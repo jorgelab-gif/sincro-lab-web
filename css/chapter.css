@@ -1,0 +1,14 @@
+/* Marcadores de capítulo, subrayado de rotulador y marquesina */
+.marker{background-image:linear-gradient(transparent 62%,var(--marker,var(--paper)) 62%,var(--marker,var(--paper)) 92%,transparent 92%);background-repeat:no-repeat;padding-inline:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.marker--lima{--marker:var(--lima)}.marker--tomate{--marker:var(--tomate)}.marker--rosa{--marker:var(--rosa)}.marker--mostaza{--marker:var(--mostaza)}.marker--paper{--marker:var(--paper)}
+.squiggle{text-decoration:underline wavy var(--accent);text-decoration-thickness:.07em;text-underline-offset:.12em}
+.circled{position:relative;display:inline-block;padding:.05em .3em}
+.circled svg{position:absolute;inset:-.25em -.3em;width:calc(100% + .6em);height:calc(100% + .5em);overflow:visible;pointer-events:none}
+.circled svg path{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round}
+.note{font-family:var(--f-hand);font-size:clamp(1.4rem,2.5vw,2rem);line-height:1;color:var(--accent);transform:rotate(-3deg);display:inline-block;max-width:16ch}
+.ticker{overflow:hidden;border-block:var(--line) solid var(--ink);background:var(--ink);color:var(--paper);padding-block:.7rem;font-family:var(--f-display);font-weight:800;font-size:clamp(1.3rem,3vw,2rem);letter-spacing:-.02em}
+.ticker-track{display:flex;width:max-content;animation:tick 40s linear infinite}
+.ticker-track span{padding-inline:1.2rem;white-space:nowrap}
+.ticker-track i{font-style:normal;color:var(--lima)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.marker--ink{--marker:var(--ink)}.marker--tomated{--marker:var(--tomate-d)}

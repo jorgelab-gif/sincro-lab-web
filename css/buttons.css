@@ -1,1 +1,7 @@
-.btn{display:inline-block;background:#0f4c5c;color:#fff;padding:.75rem 1.3rem;border-radius:.6rem;font-weight:600;text-decoration:none;border:2px solid #0f4c5c}.btn:hover{background:#08404f;color:#fff}.btn--sec{background:#fff;color:#0f4c5c}.btn--sec:hover{background:#e6f0f2;color:#0f4c5c}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.1rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--f-body);font-weight:700;font-size:var(--t-m);text-decoration:none;padding:.95rem 1.4rem;border:var(--line) solid currentColor;background:var(--fg);color:var(--bg);border-radius:var(--radius);box-shadow:5px 5px 0 currentColor;transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 currentColor;text-decoration:none}
+.btn--ghost{background:transparent;color:var(--fg)}
+.btn--ghost:hover{background:var(--fg);color:var(--bg)}
+.btn svg{width:1.3rem;height:1.3rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:1rem 1.25rem;margin-top:2rem}
+.textlink{font-weight:700}

@@ -1,1 +1,13 @@
-.acc{border:1px solid #d5e2e5;border-radius:.6rem;margin:.6rem 0;background:#fff}.acc__h{margin:0;font-size:1rem}.acc__btn{width:100%;text-align:left;font:inherit;font-weight:600;color:#0f2f3a;background:none;border:0;padding:.85rem 2.6rem .85rem 1rem;cursor:pointer;position:relative}.acc__btn::after{content:"+";position:absolute;right:1rem;top:.7rem;font-size:1.3rem;line-height:1}.acc__btn[aria-expanded=true]::after{content:"\2212"}.acc__btn:hover{background:#f2f7f8}.acc__p{padding:0 1rem 1rem}.acc__p p:last-child{margin-bottom:0}
+.acc{border-top:var(--line) solid currentColor}
+.acc details{border-bottom:var(--line) solid currentColor}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.1rem}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary h3,.acc summary .q{font-size:var(--t-l);letter-spacing:-.015em;line-height:1.15;font-weight:700}
+.acc .plus{flex:none;width:2.25rem;height:2.25rem;border:var(--line) solid currentColor;border-radius:50%;position:relative;transition:transform .3s}
+.acc .plus::before,.acc .plus::after{content:"";position:absolute;left:50%;top:50%;width:1rem;height:3px;background:currentColor;transform:translate(-50%,-50%)}
+.acc .plus::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.acc details[open] .plus{transform:rotate(180deg)}
+.acc details[open] .plus::after{transform:translate(-50%,-50%) rotate(0)}
+.acc .acc-body{padding:0 3.5rem 1.4rem 0;max-width:62ch}
+.acc summary:hover h3,.acc summary:hover .q{text-decoration:underline wavy var(--accent);text-underline-offset:.2em;text-decoration-thickness:2px}
+.acc summary .q{font-family:var(--f-display);font-weight:700;font-size:var(--t-l);letter-spacing:-.015em;line-height:1.15}

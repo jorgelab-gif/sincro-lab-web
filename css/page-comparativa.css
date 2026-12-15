@@ -1,0 +1,22 @@
+/* Capítulo 06 · Comparativa · "Dos columnas y un rasgón" · dominante rosa */
+.vs{display:grid;gap:0;position:relative}
+@media (min-width:56rem){.vs{grid-template-columns:1fr 1fr}}
+.vs-col{padding:clamp(1.5rem,4vw,3rem)}
+.vs-col--yes{background:var(--paper);color:var(--ink)}
+.vs-col--no{background:var(--ink);color:var(--paper)}
+.vs-col .eyebrow{display:inline-block;border:2px solid currentColor;padding:.2rem .6rem;transform:rotate(-2deg)}
+.vs-mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-8deg);z-index:3;display:none;background:var(--rosa);color:var(--ink);border:var(--line) solid var(--ink);font-family:var(--f-display);font-weight:900;font-size:3rem;width:5.5rem;height:5.5rem;place-items:center;border-radius:50%}
+@media (min-width:56rem){.vs-mid{display:grid}}
+.vs-col--no .list-hand{--accent:var(--rosa)}
+.vs-col--no h2,.vs-col--yes h2{font-size:clamp(1.9rem,3.6vw,3.2rem);margin-bottom:1rem}
+.cm-lede{font-family:var(--f-display);font-weight:800;font-size:var(--t-xl);line-height:1.1;max-width:26ch}
+.cm-who{display:grid;gap:1.5rem;margin-top:2rem}
+@media (min-width:56rem){.cm-who{grid-template-columns:repeat(3,1fr)}.cm-who>:nth-child(2){margin-top:2.5rem}.cm-who>:nth-child(3){margin-top:5rem}}
+.cm-who .card{background:var(--paper);box-shadow:8px 8px 0 var(--ink)}
+.cm-who .card h3{font-family:var(--f-display);font-size:var(--t-l)}
+.cm-who .card h3 .strike{background:linear-gradient(transparent 46%,var(--tomate-d) 46%,var(--tomate-d) 56%,transparent 56%)}
+.cm-table .tbl-wrap{box-shadow:10px 10px 0 var(--rosa)}
+.cm-choose .verdict{display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:baseline;border-top:var(--line) solid currentColor;padding-block:1.5rem}
+.cm-choose .verdict:last-child{border-bottom:var(--line) solid currentColor}
+.cm-choose .verdict b{font-family:var(--f-display);font-weight:900;font-size:var(--t-xl);line-height:1}
+.cm-who .card{color:var(--ink)}

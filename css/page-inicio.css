@@ -1,0 +1,30 @@
+/* Capítulo 01 · Inicio · "El calendario en el centro" · dominante tomate */
+.ch-inicio .hero h1{max-width:12ch}
+.ch-inicio .hero .note{margin-top:1.5rem}
+@media (min-width:56rem){
+  .ch-inicio .hero-fig{margin-top:-5rem;transform:rotate(2.5deg)}
+  .ch-inicio .hero h1{max-width:none}
+}
+.ch-inicio .hero-fig .ill{background:var(--paper);border:var(--line) solid var(--ink);box-shadow:12px 12px 0 var(--ink);padding:.75rem}
+.i-q-cards{display:grid;gap:1.5rem}
+@media (min-width:48rem){.i-q-cards{grid-template-columns:1fr 1fr}.i-q-cards>:nth-child(2){margin-top:4rem}}
+.i-q-cards .card{background:var(--paper);box-shadow:8px 8px 0 var(--ink)}
+.i-q-cards .card:nth-child(1){--r:-1.2deg;transform:rotate(-1.2deg)}
+.i-q-cards .card:nth-child(2){transform:rotate(1.4deg);background:var(--lima)}
+.i-dobles .stamp{--s:10rem;position:absolute;right:var(--gutter);top:-2rem}
+.i-dobles .lede{max-width:46ch}
+.i-wa .phone{max-width:20rem;margin-inline:auto}
+.i-steps{display:grid;gap:2.5rem}
+@media (min-width:56rem){.i-steps{grid-template-columns:repeat(3,1fr);align-items:start}.i-steps>:nth-child(2){margin-top:3.5rem}.i-steps>:nth-child(3){margin-top:7rem}}
+.i-steps .num-big{color:transparent;-webkit-text-stroke-color:var(--lima)}
+.i-steps h3{margin-top:.5rem}
+.i-adapt .card+.card{margin-top:1.5rem}
+@media (min-width:56rem){.i-adapt .card:nth-child(2){margin-left:3rem}}
+.ch-inicio .cta-band .btn{--fg:var(--ink);--bg:var(--paper)}
+.i-canales .chips{margin-top:0}
+.i-canales .textlink{color:var(--lima)}
+.i-duo{display:grid;gap:1.5rem}
+@media (min-width:40rem){.i-duo{grid-template-columns:1fr 1fr;align-items:start}.i-duo>:nth-child(2){margin-top:3rem}}
+.i-wa .phone{max-width:20rem;margin-inline:auto}
+.i-wa .stack h3{margin-bottom:.4rem}
+

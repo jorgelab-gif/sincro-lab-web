@@ -1,1 +1,18 @@
-.card{background:#fff;border:1px solid #d5e2e5;border-radius:.8rem;padding:1.15rem 1.25rem}.card h3{margin-top:0}.card p:last-child,.card ul:last-child{margin-bottom:0}.tag{display:inline-block;font-size:.8rem;font-weight:700;padding:.1rem .55rem;border-radius:99px;margin-bottom:.4rem;background:#e8e8ee;color:#33333f}.tag--wip{background:#ffe9b8;color:#5c3d00}.tag--ok{background:#d9f0e1;color:#0e4a24}
+.card{border:var(--line) solid currentColor;background:var(--card-bg,transparent);padding:clamp(1.25rem,3vw,2rem);border-radius:var(--radius);position:relative}
+.card h3{margin-bottom:.75rem}
+.card--note{background:var(--mostaza);color:var(--ink);box-shadow:8px 8px 0 var(--ink);transform:rotate(var(--r,-1.5deg))}
+.card--paper{background:var(--paper);color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.card--ink{background:var(--ink);color:var(--paper)}
+.num-big{font-family:var(--f-display);font-weight:900;font-size:clamp(4rem,12vw,9rem);line-height:.8;letter-spacing:-.06em;-webkit-text-stroke:3px currentColor;color:transparent}
+.list-hand li{position:relative;padding-left:2rem}
+.list-hand li+li{margin-top:.6rem}
+.list-hand li::before{content:"";position:absolute;left:0;top:.45em;width:1.1rem;height:.6rem;border-left:4px solid var(--accent);border-bottom:4px solid var(--accent);transform:rotate(-48deg) skew(8deg)}
+.list-x li::before{content:"×";border:0;transform:none;top:-.1em;font-family:var(--f-display);font-weight:900;font-size:1.6rem;line-height:1;color:var(--tomate-d)}
+.cols-2{display:grid;gap:1.5rem}
+@media (min-width:48rem){.cols-2{grid-template-columns:1fr 1fr}}
+.faq-grid{display:grid;gap:3rem}
+@media (min-width:56rem){.faq-grid{grid-template-columns:5fr 7fr;align-items:start}}
+.cta-band{text-align:left}
+.cta-band h2{font-size:var(--t-3xl);max-width:14ch;line-height:.9}
+.cta-band .cta-title{font-family:var(--f-display);font-weight:900;font-size:var(--t-3xl);line-height:.9;letter-spacing:-.035em;max-width:14ch;text-wrap:balance;hyphens:manual}
+.step-title{font-family:var(--f-display);font-weight:700;font-size:var(--t-xl);line-height:1.05;letter-spacing:-.025em;margin-top:.5rem}

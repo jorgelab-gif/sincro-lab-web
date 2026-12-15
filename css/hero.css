@@ -1,1 +1,8 @@
-.hero{padding:2.5rem 0 2rem;background:linear-gradient(180deg,#f2f7f8,#fff)}.hero__grid{display:grid;gap:2rem;align-items:center}.lead{font-size:1.15rem;color:#2b4350;max-width:40rem}@media(min-width:48rem){.hero__grid{grid-template-columns:1.1fr .9fr}}
+.hero{position:relative;overflow:hidden;padding-block:clamp(2.5rem,6vw,5rem) clamp(4rem,9vw,8rem)}
+.hero .lede{margin-top:1.75rem}
+.hero-fig{position:relative}
+.chapter-tag{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;font-family:var(--f-mono);font-size:var(--t-xs);letter-spacing:.12em;text-transform:uppercase;margin-bottom:1.5rem}
+.chapter-tag b{display:inline-block;border:2px solid currentColor;border-radius:50%;padding:.25em .6em;font-weight:700;transform:rotate(-4deg)}
+.chapter-num{position:absolute;right:-.02em;bottom:.02em;font-family:var(--f-display);font-weight:900;font-size:var(--t-mega);line-height:1;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:3px currentColor;opacity:.28;pointer-events:none;user-select:none;z-index:0}
+.hero .wrap{position:relative;z-index:1}
+.hero--plain{padding-block:clamp(2.5rem,6vw,5rem) clamp(3rem,7vw,6rem)}

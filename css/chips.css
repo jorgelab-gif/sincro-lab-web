@@ -1,0 +1,8 @@
+/* Etiquetas de canales, dibujadas como pegatinas */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem .7rem;margin:0 0 1.75rem}
+.chip{font-family:var(--f-mono);font-size:var(--t-s);font-weight:700;letter-spacing:.02em;padding:.45rem .9rem;border:var(--line) solid currentColor;border-radius:2rem;background:var(--chip-bg,transparent);transform:rotate(var(--r,0deg));white-space:nowrap}
+.chip:nth-child(3n){--r:-1.2deg}.chip:nth-child(3n+1){--r:.9deg}.chip:nth-child(5n){--r:-.4deg;background:var(--lima);color:var(--ink);border-color:var(--ink)}
+.chips--big .chip{font-size:var(--t-m);padding:.6rem 1.15rem}
+.block--paper .chip:nth-child(5n),.block--paper2 .chip:nth-child(5n){background:var(--lima)}
+.block--cobalto .chip{border-color:var(--paper)}
+@media (max-width:30rem){.chip{white-space:normal}}

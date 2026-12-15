@@ -1,0 +1,6 @@
+/* Contacto · "El sobre" · tomate */
+.ch-contacto .hero h1{max-width:12ch}
+.ct-side{display:grid;gap:2rem;align-content:start}
+.ct-fig{max-width:22rem;transform:rotate(3deg)}
+.ct-h2{font-size:var(--t-xl);margin-bottom:.75rem}
+.ct-side .card{--r:-1.5deg}

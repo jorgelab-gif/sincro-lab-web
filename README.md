@@ -1,47 +1,39 @@
-# Sincro Lab · web comercial (estática)
+# Sincro Lab · web comercial (experimental)
 
-Sitio de varias páginas en HTML plano, con CSS modular (un archivo por componente en `css/`) y un único archivo de JavaScript (`js/main.js`) que solo se usa para el menú móvil y los acordeones de precios y preguntas frecuentes. Sin React, sin frameworks y sin paso de compilación.
-
-## Páginas
-
-| Menú | Archivo |
-|---|---|
-| Inicio | `index.html` |
-| Cómo funciona | `como-funciona/index.html` |
-| Funciones | `funciones/index.html` |
-| Integraciones | `integraciones/index.html` |
-| Precios | `precios/index.html` |
-| Comparativa | `comparativa/index.html` |
-| Blog | `blog/index.html` |
-
-Los encabezados (H1, H2, H3), los títulos y las descripciones siguen la arquitectura de `20261215-1413-sincrolab-arquitectura-web-encabezados.md`. Los enlaces internos son absolutos desde la raíz (`/precios/`), así que hay que servir la carpeta desde la raíz de un servidor.
+Sitio estático: HTML, CSS modular y un único archivo de JavaScript. Sin frameworks ni paso de compilación. Funciona con cualquier servidor estático (en Render se publica como sitio estático desde la rama main).
 
 ## Cómo verlo en local
 
-Desde esta carpeta, con cualquiera de estas dos opciones:
+Desde esta carpeta:
 
-```
-python -m http.server 8080
-npx serve .
-```
+~~~
+python3 -m http.server 8000
+~~~
 
-Y abre http://localhost:8080/. (Si abres los archivos con doble clic no se cargarán los estilos, porque las rutas empiezan por `/`.)
+y abre http://localhost:8000/.
+
+## Páginas
+
+- Menú (8 capítulos): Inicio, Cómo funciona, Funciones, Integraciones, Precios, Comparativa, Quiénes somos, Blog.
+- Fuera del menú: Contacto (`/contacto/`, formulario real), Gracias (`/gracias/`, tras enviar el formulario, con noindex), Aviso legal, Política de privacidad y Política de cookies (enlazadas desde el pie).
+- `sitemap.xml` y `robots.txt` con el dominio https://sincro-lab.com.
+
+## Formulario de contacto
+
+Envía a FormSubmit (https://formsubmit.co/hola@jorgelaborda.es) con captcha, plantilla de tabla y un campo trampa (`_honey`). La primera vez que se envíe un mensaje, FormSubmit manda un correo de activación a esa dirección: hay que confirmarlo una vez. El valor `_next` se ajusta por JavaScript al dominio donde esté publicada la web.
+
+## Textos legales
+
+Aviso legal, privacidad y cookies llevan un comentario HTML (no visible) que indica que el texto está pendiente de revisión por un abogado. Los datos del titular proceden de las otras webs de Jorge Laborda (sexcalofrios.es y andadron.es).
 
 ## Pendiente
 
-- **Imágenes reales.** Hoy cada página tiene un hueco con la etiqueta «Imagen pendiente» y el texto alternativo de la arquitectura (en `aria-label`). Al poner una imagen, sustituye el `<figure class="ph">` por un `<img>` con ese alt, con `width` y `height`. Falta también una imagen para Open Graph (`og:image`) y los iconos de aplicación (hoy solo hay `favicon.svg`).
-- **Precios y textos de Precios.** Todos los importes y condiciones están marcados `[A CONFIRMAR]`: precio del plan base, periodicidad, IVA, permanencia, qué incluye cada plan, tarifa de personalización. También las respuestas del FAQPage de Precios (JSON-LD) llevan esa marca.
-- **Plan a medida de 150 €.** Confirmar el nombre y si «Al Patio» es un plan o el cliente piloto (no publicar el nombre de un cliente sin permiso).
-- **Otros datos por confirmar:** intervalo real de lectura de reservas en producción, plazo de puesta en marcha, rango de reservas que se importa al empezar, tiempos de respuesta del soporte y estado del piloto.
-- **Estado de WhatsApp.** La web dice «en despliegue»; actualizar cuando esté activo en producción.
-- **Páginas legales** (aviso legal, privacidad, cookies) y datos del titular: no existen todavía; el pie de página lo indica.
-- **sitemap.xml y robots.txt:** pendientes.
-- **Dominio.** Las URL canónicas y Open Graph usan `https://sincro-lab.com`. Confirmar el dominio definitivo y cambiarlo en las 7 páginas (buscar y reemplazar).
-- **Comparativa.** Precios de terceros consultados el 15/12/2026; revisarlos antes de publicar.
-- **Blog.** Los tres artículos iniciales aparecen como «Próximamente»; aún no están escritos.
+- **Dominio:** canonical, og:url, sitemap y robots usan https://sincro-lab.com. Si cambia, buscar y reemplazar.
+- **Imágenes:** los héroes, las fotos de Quiénes somos y las ranuras son marcadores con ilustración SVG. Faltan capturas reales de la app, las dos fotos y una imagen Open Graph de 1200×630.
+- **Textos que hay que contrastar con el producto:** plazo de unas 2 semanas, plantillas y mensajes automáticos, precios sugeridos según la demanda, aviso de errores de sincronización («En desarrollo» en la comparativa) y la afirmación de que los datos de la app no salen de Europa.
+- **Revisión legal:** pasar las tres páginas legales al abogado.
+- **Precios:** son orientativos, sin IVA, y no se explican aquí su base ni su cálculo.
 
-## Reglas de contenido
+## Cómo está hecha
 
-- La palabra que designa al conector técnico aparece una sola vez en toda la web, en la nota técnica de Integraciones.
-- Tono de consultor, tuteo, sin superlativos.
-- Contacto: hola@sincro-lab.com.
+Ver DESIGN.md (paleta, tipografía, retícula, movimiento, ilustración y qué distingue cada capítulo). Las fuentes están alojadas en `fonts/`: no se carga nada de terceros.

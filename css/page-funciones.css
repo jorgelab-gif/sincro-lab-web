@@ -1,0 +1,37 @@
+/* Capítulo 03 · Funciones · "Sellos y notas pegadas" · dominante lima */
+.ch-funciones .hero .stamp{--s:9rem;position:absolute;left:var(--gutter);bottom:1rem;--stamp:var(--tomate-d)}
+.fn-bento{display:grid;gap:clamp(1rem,2.5vw,2rem)}
+@media (min-width:56rem){.fn-bento{grid-template-columns:repeat(12,1fr);align-items:start}
+  .fn-bento>.t1{grid-column:1/8}.fn-bento>.t2{grid-column:8/13;margin-top:3rem}
+  .fn-bento>.t3{grid-column:2/7}.fn-bento>.t4{grid-column:7/13;margin-top:2rem}
+  .fn-bento>.t5{grid-column:1/5}.fn-bento>.t6{grid-column:5/9;margin-top:2.5rem}.fn-bento>.t7{grid-column:9/13}}
+.fn-tile{padding:clamp(1.25rem,3vw,2.25rem);border:var(--line) solid var(--ink);box-shadow:8px 8px 0 var(--ink);position:relative;transform:rotate(var(--r,0deg))}
+.fn-tile h2{font-size:clamp(1.7rem,3vw,2.8rem);margin-bottom:1rem}
+.fn-tile h3{font-size:var(--t-l);margin:1.25rem 0 .5rem}
+.fn-tile.t1{background:var(--paper);color:var(--ink);--r:-.8deg}
+.fn-tile.t2{background:var(--ink);color:var(--paper);--r:1deg;box-shadow:8px 8px 0 var(--tomate)}
+.fn-tile.t3{background:var(--tomate);color:var(--ink);--r:.8deg}
+.fn-tile.t4{background:var(--cobalto);color:var(--paper);--r:-1deg}
+.fn-tile.t5{background:var(--mostaza);color:var(--ink);--r:-1.4deg}
+.fn-tile.t6{background:var(--paper);color:var(--ink);--r:1.2deg}
+.fn-tile.t7{background:var(--rosa);color:var(--ink);--r:-.6deg}
+.fn-tile .stamp{position:absolute;right:.6rem;top:-2.2rem;--s:7.5rem;--stamp:var(--lima);font-size:.62rem;padding:.4rem}
+.fn-tile .stamp b{font-size:1.25em}
+@media (min-width:70rem){.fn-tile .stamp{right:-1rem}}
+.fn-tile.t2 .stamp{--stamp:var(--lima)}
+.fn-tile .tape{position:absolute;left:50%;top:-1rem;width:6rem;height:1.8rem;margin-left:-3rem;background:rgba(247,194,59,.85);transform:rotate(-3deg);mix-blend-mode:multiply}
+.fn-custom{margin-top:clamp(3rem,8vw,6rem)}
+@media (min-width:56rem){
+  .fn-bento>.t1{grid-column:1/8}.fn-bento>.t2{grid-column:8/13;margin-top:3rem}
+  .fn-bento>.t3{grid-column:1/7}.fn-bento>.t4{grid-column:7/13;margin-top:2rem}
+  .fn-bento>.t5{grid-column:2/7}.fn-bento>.t6{grid-column:7/10;margin-top:2.5rem}.fn-bento>.t7{grid-column:10/13}
+  .fn-bento>.t8{grid-column:1/8}
+}
+.fn-tile.t3{background:var(--tomate);color:var(--ink)}
+.fn-tile.t4{background:var(--cobalto);color:var(--paper)}
+.fn-tile.t5{background:var(--mostaza);color:var(--ink);--r:-1.4deg}
+.fn-tile.t6{background:var(--paper);color:var(--ink);--r:1.2deg}
+.fn-tile.t7{background:var(--cielo);color:var(--ink);--r:-.8deg}
+.fn-tile.t8{background:var(--rosa);color:var(--ink);--r:.6deg}
+
+@media (max-width:47.99rem){.fn-tile .stamp{display:none}}

@@ -1,0 +1,24 @@
+/* Capítulo 02 · Cómo funciona · "El camino" · dominante cobalto */
+.ch-como-funciona .hero .lede{max-width:40ch}
+.cf-path{position:relative;padding-block:var(--sec-y)}
+.cf-path::before{content:"";position:absolute;inset:0 auto 0 50%;width:40px;margin-left:-20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='240' viewBox='0 0 40 240'%3E%3Cpath d='M20 0 C4 40 36 70 20 120 S4 200 20 240' fill='none' stroke='%23C9F23D' stroke-width='4' stroke-dasharray='2 12' stroke-linecap='round'/%3E%3C/svg%3E") repeat-y center top/40px 240px;display:none}
+@media (min-width:56rem){.cf-path::before{display:block}}
+.cf-step{position:relative;display:grid;gap:1rem;padding:clamp(1.25rem,3vw,2rem);background:var(--paper);color:var(--ink);border:var(--line) solid var(--ink);box-shadow:10px 10px 0 var(--lima);margin-bottom:3rem}
+.cf-step:last-child{margin-bottom:0}
+.cf-step .num-big{color:var(--cobalto);-webkit-text-stroke:0;font-size:clamp(5rem,12vw,9rem)}
+.cf-step .circled{--accent:var(--tomate-d)}
+@media (min-width:56rem){
+  .cf-step{width:min(46%,34rem);margin-bottom:-1rem}
+  .cf-step:nth-child(even){margin-left:auto}
+  .cf-step:nth-child(odd){--r0:-4deg}
+  .cf-step::after{content:"";position:absolute;top:2.5rem;width:3rem;border-top:4px dashed var(--lima)}
+  .cf-step:nth-child(odd)::after{left:100%}
+  .cf-step:nth-child(even)::after{right:100%}
+  .cf-step:nth-child(2){transform:translateY(-1rem)}
+}
+.cf-step h2{font-size:clamp(1.7rem,3.2vw,2.6rem)}
+.cf-step h3{font-size:var(--t-l);margin-top:.5rem;color:var(--cobalto)}
+.cf-problem .big-q{font-size:var(--t-2xl);font-family:var(--f-display);font-weight:900;line-height:.95}
+.cf-time .stamp{--s:9rem;--stamp:var(--lima)}
+.cf-next{font-family:var(--f-display);font-weight:900;font-size:var(--t-2xl);line-height:.95}
+.ch-como-funciona .hero h1{font-size:clamp(2.2rem,1rem + 5.2vw,5.4rem)}

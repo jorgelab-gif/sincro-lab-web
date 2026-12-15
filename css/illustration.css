@@ -1,0 +1,22 @@
+/* Reglas de ilustración: trazo grueso, sin degradados, esquinas que no cierran */
+.ill{width:100%;height:auto;overflow:visible}
+.ill *{vector-effect:non-scaling-stroke}
+.ill .ln{fill:none;stroke:var(--ink);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.ill .ln--thin{stroke-width:2}
+.ill .ln--paper{stroke:var(--paper)}
+.ill .fl-paper{fill:var(--paper)}.ill .fl-ink{fill:var(--ink)}.ill .fl-a{fill:var(--canal-a)}.ill .fl-b{fill:var(--canal-b)}
+.ill .fl-lima{fill:var(--lima)}.ill .fl-mostaza{fill:var(--mostaza)}.ill .fl-rosa{fill:var(--rosa)}.ill .fl-tomate{fill:var(--tomate)}.ill .fl-cobalto{fill:var(--cobalto)}.ill .fl-none{fill:none}
+.ill text{font-family:var(--f-hand);font-weight:700;fill:var(--ink)}
+.ill .txt-paper{fill:var(--paper)}
+.ill .txt-mono{font-family:var(--f-mono);font-weight:700;letter-spacing:.06em}
+.ill .shadow{fill:var(--ink)}
+.rough{filter:url(#rough)}
+.draw path.ln,.draw line.ln{stroke-dasharray:var(--len,1200);stroke-dashoffset:0}
+.js .draw:not(.is-in) path.ln.d,.js .draw:not(.is-in) .d{stroke-dashoffset:var(--len,1200)}
+.draw .d{transition:stroke-dashoffset 1.6s cubic-bezier(.6,.1,.2,1)}
+/* Marcador de posición de imagen */
+.slot{position:relative;border:var(--line) dashed currentColor;background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(127,127,127,.18) 10px 12px);aspect-ratio:4/3;display:grid;place-items:center;padding:1.25rem;text-align:center}
+.slot figcaption,.slot-label{font-family:var(--f-mono);font-size:var(--t-xs);letter-spacing:.08em;text-transform:uppercase;max-width:32ch}
+.slot-label{display:block;margin-top:.6rem}
+.tag-ph{display:inline-block;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:.2rem .5rem;position:absolute;left:.6rem;top:.6rem;transform:rotate(-2deg);z-index:2}
+.hero-fig .tag-ph{left:auto;right:.6rem;top:-.6rem}

@@ -1,0 +1,17 @@
+/* Capítulo 07 · Blog · "El cuaderno" · dominante bosque */
+.bl-paper{background-color:var(--paper);color:var(--ink);background-image:linear-gradient(90deg,transparent 0 calc(var(--gutter) + 2.2rem),rgba(229,57,31,.7) calc(var(--gutter) + 2.2rem) calc(var(--gutter) + 2.2rem + 2px),transparent calc(var(--gutter) + 2.2rem + 2px)),repeating-linear-gradient(transparent 0 2.1rem,rgba(30,59,203,.28) 2.1rem 2.2rem)}
+.bl-paper .wrap{padding-left:calc(var(--gutter) + 3.4rem)}
+.ch-blog .hero .note{margin-top:1.25rem;color:var(--lima)}
+.bl-cards{display:grid;gap:2rem;margin-top:1rem}
+@media (min-width:56rem){.bl-cards{grid-template-columns:repeat(3,1fr)}.bl-cards>:nth-child(2){margin-top:3rem}.bl-cards>:nth-child(3){margin-top:1.5rem}}
+.bl-card{background:#fff;color:var(--ink);border:var(--line) solid var(--ink);box-shadow:8px 8px 0 var(--bosque);padding:1.5rem 1.5rem 1.75rem;position:relative;transform:rotate(var(--r,0deg));background-image:repeating-linear-gradient(transparent 0 1.9rem,rgba(30,59,203,.2) 1.9rem 2rem);background-position:0 3.6rem}
+.bl-card .card-title{font-family:var(--f-display);font-weight:800;font-size:var(--t-l);line-height:1.15;margin:.75rem 0 1rem;background:#fff;padding-block:.2rem}
+.bl-card .sticker{--r:-3deg;position:absolute;right:-.6rem;top:-.9rem;background:var(--tomate);color:var(--ink)}
+.bl-card .meta{font-family:var(--f-mono);font-size:var(--t-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--cobalto)}
+.bl-card p.small{background:#fff;font-size:var(--t-s)}
+.bl-cats{display:grid;gap:1.5rem}
+@media (min-width:56rem){.bl-cats{grid-template-columns:repeat(3,1fr)}}
+.bl-cat{border:var(--line) solid var(--lima);padding:1.5rem;border-radius:0 1.2rem 0 0;position:relative;margin-top:1.2rem}
+.bl-cat::before{content:"";position:absolute;left:-3px;top:-1.2rem;width:40%;height:1.2rem;border:var(--line) solid var(--lima);border-bottom:0;border-radius:.5rem .5rem 0 0;background:var(--bosque)}
+.bl-cat h3{color:var(--lima);margin-bottom:.6rem}
+.bl-cta{font-family:var(--f-display);font-weight:900;font-size:var(--t-2xl);line-height:.95;max-width:18ch}

@@ -1,68 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog de Sincro Lab: guías para gestionar Airbnb y Booking</title>
-<meta name="description" content="Guías prácticas para propietarios: sincronizar calendarios, evitar dobles reservas, iCal y más. Consejos honestos, sin rodeos.">
-<meta name="robots" content="index,follow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog de Sincro Lab: guías para gestionar Airbnb, Booking y más</title>
+<meta name="description" content="Guías prácticas para propietarios y hoteleros: sincronizar calendarios, evitar dobles reservas, iCal y más. Consejos honestos, sin rodeos.">
 <link rel="canonical" href="https://sincro-lab.com/blog/">
-<meta name="theme-color" content="#0f4c5c">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0E4B38">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Sincro Lab">
-<meta property="og:title" content="Blog de Sincro Lab: guías para gestionar Airbnb y Booking">
-<meta property="og:description" content="Guías prácticas para propietarios: sincronizar calendarios, evitar dobles reservas, iCal y más. Consejos honestos, sin rodeos.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Blog de Sincro Lab: guías para gestionar Airbnb, Booking y más">
+<meta property="og:description" content="Guías prácticas para propietarios y hoteleros: sincronizar calendarios, evitar dobles reservas, iCal y más. Consejos honestos, sin rodeos.">
 <meta property="og:url" content="https://sincro-lab.com/blog/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Blog de Sincro Lab: guías para gestionar Airbnb y Booking">
-<meta name="twitter:description" content="Guías prácticas para propietarios: sincronizar calendarios, evitar dobles reservas, iCal y más. Consejos honestos, sin rodeos.">
-<link rel="stylesheet" href="/css/base.css">
-<link rel="stylesheet" href="/css/layout.css">
-<link rel="stylesheet" href="/css/header.css">
-<link rel="stylesheet" href="/css/hero.css">
-<link rel="stylesheet" href="/css/buttons.css">
-<link rel="stylesheet" href="/css/cards.css">
-<link rel="stylesheet" href="/css/steps.css">
-<link rel="stylesheet" href="/css/placeholder.css">
-<link rel="stylesheet" href="/css/accordion.css">
-<link rel="stylesheet" href="/css/table.css">
-<link rel="stylesheet" href="/css/pricing.css">
-<link rel="stylesheet" href="/css/blog.css">
-<link rel="stylesheet" href="/css/cta.css">
-<link rel="stylesheet" href="/css/footer.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://sincro-lab.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://sincro-lab.com/blog/"}]}</script>
+<meta name="twitter:title" content="Blog de Sincro Lab: guías para gestionar Airbnb, Booking y más">
+<meta name="twitter:description" content="Guías prácticas para propietarios y hoteleros: sincronizar calendarios, evitar dobles reservas, iCal y más. Consejos honestos, sin rodeos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23F0583A'/%3E%3Cpath d='M10 22C10 13 18 8 26 9s11 4 12 8M38 26c0 9-8 14-16 13s-11-4-12-8' fill='none' stroke='%2315110E' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/fraunces-latin-500-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/blocks.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/buttons.css">
+<link rel="stylesheet" href="../css/hero.css">
+<link rel="stylesheet" href="../css/chapter.css">
+<link rel="stylesheet" href="../css/illustration.css">
+<link rel="stylesheet" href="../css/stamp.css">
+<link rel="stylesheet" href="../css/cards.css">
+<link rel="stylesheet" href="../css/chips.css">
+<link rel="stylesheet" href="../css/form.css">
+<link rel="stylesheet" href="../css/accordion.css">
+<link rel="stylesheet" href="../css/table.css">
+<link rel="stylesheet" href="../css/motion.css">
+<link rel="stylesheet" href="../css/page-blog.css">
+<script>document.documentElement.className+=" js"</script>
 </head>
-<body>
+<body class="ch ch-blog" data-chapter="08">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></svg>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<header class="hdr"><div class="hdr__bar wrap"><a class="logo" href="/">Sincro Lab</a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>Menú</button><nav class="nav" id="menu" aria-label="Principal"><ul><li><a href="/">Inicio</a></li><li><a href="/como-funciona/">Cómo funciona</a></li><li><a href="/funciones/">Funciones</a></li><li><a href="/integraciones/">Integraciones</a></li><li><a href="/precios/">Precios</a></li><li><a href="/comparativa/">Comparativa</a></li><li><a href="/blog/" aria-current="page">Blog</a></li></ul></nav></div></header>
-<main id="contenido">
-<section class="hero"><div class="wrap hero__grid"><div>
-<h1>Guías para gestionar tus apartamentos en Airbnb y Booking</h1>
-<p class="lead">Guías prácticas para propietarios, sin rodeos. Estamos preparando los primeros artículos.</p>
-
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="../index.html" aria-label="Sincro Lab, inicio"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="ill"><path d="M8 22 C8 12 17 6 26 7 C32 8 37 11 39 16" fill="none" stroke="#15110E" stroke-width="4" stroke-linecap="round"/><path d="M32 10 L40 16 L31 20" fill="none" stroke="#15110E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 26 C40 36 31 42 22 41 C16 40 11 37 9 32" fill="none" stroke="#F0583A" stroke-width="4" stroke-linecap="round"/><path d="M16 38 L8 32 L17 28" fill="none" stroke="#F0583A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>Sincro <em>Lab</em></span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav class="nav" id="menu" aria-label="Principal"><ul>
+<li><a href="../index.html"><small>01</small>Inicio</a></li>
+<li><a href="../como-funciona/index.html"><small>02</small>Cómo funciona</a></li>
+<li><a href="../funciones/index.html"><small>03</small>Funciones</a></li>
+<li><a href="../integraciones/index.html"><small>04</small>Integraciones</a></li>
+<li><a href="../precios/index.html"><small>05</small>Precios</a></li>
+<li><a href="../comparativa/index.html"><small>06</small>Comparativa</a></li>
+<li><a href="../quienes-somos/index.html"><small>07</small>Quiénes somos</a></li>
+<li><a href="../blog/index.html" aria-current="page"><small>08</small>Blog</a></li>
+<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener">Entrar a la app</a></li>
+</ul></nav>
 </div>
-<figure class="ph" role="img" aria-label="Guías de Sincro Lab para gestionar apartamentos turísticos"><div class="ph__box"><span class="ph__tag">Imagen pendiente</span><span class="ph__desc">Ilustración del calendario y de un propietario</span></div></figure>
-</div></section>
-<section class="sec"><div class="wrap"><h2>Últimos artículos</h2>
-<p>Los primeros artículos aún no están publicados. Estos son los tres que vienen:</p>
-<div class="cols">
-<article class="card post"><span class="tag tag--wip">Próximamente</span><h3>iCal o channel manager: cómo sincronizar Airbnb y Booking sin dobles reservas</h3><p>Qué es iCal, por qué parece gratis y cuándo te basta.</p></article>
-<article class="card post"><span class="tag tag--wip">Próximamente</span><h3>Cómo evitar una doble reserva en Airbnb y Booking</h3><p>Por qué ocurre y qué hacer cuando ya ha pasado.</p></article>
-<article class="card post"><span class="tag tag--wip">Próximamente</span><h3>Airbnb calendar sync: how to sync Airbnb and Booking.com</h3><p>The English version, for hosts who search in English.</p></article>
-</div></div></section>
-<section class="sec sec--alt"><div class="wrap"><h2>Categorías</h2>
-<div class="cols"><div class="card"><h3>Sincronización de calendarios</h3><p>iCal, conexiones directas y cuándo usar cada una.</p></div><div class="card"><h3>Dobles reservas</h3><p>Causas, prevención y qué hacer si ocurren.</p></div><div class="card"><h3>Comunicación con huéspedes</h3><p>Mensajes, plantillas y WhatsApp.</p></div></div>
-<p>Mientras tanto, puedes ver cómo se comparan las opciones en la <a href="/comparativa/">comparativa</a>.</p></div></section>
-<section class="sec cta"><div class="wrap"><p class="cta__title">¿Hay algo que te gustaría que explicáramos?</p><p>Escríbenos y lo incluimos en una guía.</p><p><a class="btn" href="mailto:hola@sincro-lab.com?subject=Quiero%20probar%20Sincro%20Lab">Escríbenos a hola@sincro-lab.com</a></p></div></section>
+</header>
+<main id="contenido">
+<section class="hero block block--chapter" aria-labelledby="h1">
+<span class="chapter-num" aria-hidden="true">08</span>
+<div class="wrap"><div class="grid">
+<div class="c-7 center">
+<p class="chapter-tag"><span>Capítulo</span><b>08</b><span>de 08 · Blog</span></p>
+<h1 id="h1">Guías para gestionar tus alojamientos en <span class="marker marker--ink">Airbnb, Booking y más</span></h1>
+<p class="lede">Notas prácticas para propietarios y hoteleros: sincronizar calendarios, evitar dobles reservas, entender iCal. Sin rodeos.</p>
+
+<p class="note">las primeras guías están en preparación</p>
+</div>
+<figure class="hero-fig c-5 s-8 center" role="img" aria-label="Guías de Sincro Lab para gestionar apartamentos turísticos y hoteles" data-reveal="tilt"><span class="tag-ph">Placeholder · imagen real pendiente</span><svg class="ill" viewBox="0 0 540 400" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true"><g class="rough"><rect x="10" y="10" width="520" height="380" class="fl-paper"/><path class="ln d" style="--len:696" d="M7.0 9.9 Q272.1 7.8 533.1 9.8"/><path class="ln d" style="--len:514" d="M529.9 7.5 Q528.8 199.8 530.2 393.8"/><path class="ln d" style="--len:696" d="M532.6 389.3 Q268.2 390.1 6.2 390.0"/><path class="ln d" style="--len:514" d="M10.9 394.0 Q10.0 202.7 10.6 6.7"/><path class="ln ln--thin" style="stroke:var(--tomate-d)" style="--len:514" d="M59.5 7.6 Q59.6 201.2 59.5 392.9"/><path class="ln d" style="--len:241" d="M87.5 50.7 Q176.6 50.5 262.7 49.7"/><path class="ln d" style="--len:215" d="M260.4 46.2 Q259.0 123.6 259.1 202.9"/><path class="ln d" style="--len:241" d="M263.6 200.8 Q173.8 198.8 86.4 199.2"/><path class="ln d" style="--len:215" d="M90.4 202.8 Q90.8 122.9 91.0 46.0"/><path class="ln ln--thin" style="--len:241" d="M87.7 86.8 Q175.8 86.0 262.5 87.2"/><path class="ln ln--thin" style="--len:241" d="M86.5 124.8 Q175.5 124.9 262.8 123.2"/><path class="ln ln--thin" style="--len:241" d="M86.9 160.4 Q175.0 161.4 262.1 161.5"/><path class="ln ln--thin" style="--len:215" d="M124.4 46.7 Q124.6 124.9 123.6 203.1"/><path class="ln ln--thin" style="--len:215" d="M158.0 46.8 Q157.9 126.3 158.6 203.9"/><path class="ln ln--thin" style="--len:215" d="M192.6 46.8 Q192.2 125.3 191.5 203.4"/><path class="ln ln--thin" style="--len:215" d="M227.0 48.0 Q226.0 124.6 226.4 203.0"/><rect x="124" y="87" width="102" height="30" rx="5" class="fl-a"/><rect x="158" y="124" width="68" height="30" rx="5" class="fl-b"/><text x="96" y="40" font-size="26">dic</text><path class="ln d" style="--len:319" d="M435.3 130.0 Q429.8 144.3 425.7 150.7 Q421.7 157.2 414.5 159.8 Q407.4 162.4 400.0 162.2 Q392.7 162.0 385.5 159.6 Q378.3 157.2 374.4 150.7 Q370.6 144.2 369.1 137.1 Q367.7 130.0 367.6 122.2 Q367.6 114.4 373.3 109.1 Q379.1 103.7 385.8 100.6 Q392.6 97.4 400.2 96.6 Q407.8 95.7 414.2 100.0 Q420.5 104.3 426.1 109.5 Q431.7 114.7 432.3 122.4 Q432.9 130.0 432.2 137.6"/><path class="ln d" style="--len:144" d="M400.5 160.2 Q400.1 211.7 399.8 263.7"/><path class="ln d" style="--len:93" d="M401.3 187.2 Q380.1 210.8 358.8 233.1"/><path class="ln d" style="--len:92" d="M396.8 189.2 Q424.2 205.6 448.7 224.2"/><path class="ln d" style="--len:118" d="M401.5 257.2 Q386.9 293.4 370.5 332.1"/><path class="ln d" style="--len:119" d="M398.2 257.0 Q413.5 296.7 431.0 332.6"/><path d="M386 124 q6 8 12 0 M408 124 q6 8 12 0" class="ln ln--thin"/><path d="M388 142 q12 10 24 0" class="ln ln--thin"/><path class="ln" style="--len:56" d="M436.2 208.6 Q453.5 208.9 471.5 207.9"/><path class="ln" style="--len:59" d="M468.5 204.5 Q468.0 223.8 468.8 241.3"/><path class="ln" style="--len:56" d="M470.7 237.3 Q454.3 238.0 437.9 238.5"/><path class="ln" style="--len:59" d="M440.0 241.0 Q439.3 222.5 439.2 205.3"/><path class="ln" style="--len:35" d="M464.7 217.8 Q473.0 217.0 482.1 217.6"/><text x="300" y="86" font-size="26" style="fill:var(--cobalto)">¿de dónde viene</text><text x="300" y="116" font-size="26" style="fill:var(--cobalto)">esta reserva?</text><path class="ln" style="--len:91" d="M352.6 125.9 Q323.2 139.6 297.2 150.9"/><path class="ln" style="--len:38" d="M300.3 149.2 Q303.5 143.4 307.3 138.9"/><path class="ln" style="--len:38" d="M299.6 149.5 Q306.1 150.9 313.4 150.8"/><path class="ln ln--thin" style="--len:293" d="M86.0 249.1 Q193.5 250.4 302.3 250.1"/><path class="ln ln--thin" style="--len:293" d="M87.5 288.3 Q197.2 287.0 303.0 288.7"/><path class="ln ln--thin" style="--len:293" d="M86.8 326.7 Q195.9 325.4 303.3 325.8"/><text x="92" y="244" font-size="24">1 · iCal o channel manager</text><text x="92" y="282" font-size="24">2 · evitar una doble reserva</text><text x="92" y="320" font-size="24">3 · airbnb calendar sync</text></g></svg></figure>
+</div></div>
+</section><section class="section bl-paper" aria-labelledby="h-u"><div class="wrap"><h2 id="h-u" class="sec-title sec-title--wide scrub">Últimos artículos</h2><div class="bl-cards"><article class="bl-card" data-reveal="tilt" style="--r:-1.2deg;--d:0.00s"><span class="sticker">En preparación</span><p class="meta">Sincronización de calendarios</p><p class="card-title">iCal o channel manager: cómo sincronizar Airbnb, Booking y más canales sin dobles reservas</p><p class="small">Qué es iCal, por qué parece gratis y dónde falla, y cuándo compensa pasar a otra cosa.</p></article><article class="bl-card" data-reveal="tilt" style="--r:1deg;--d:0.12s"><span class="sticker">En preparación</span><p class="meta">Dobles reservas</p><p class="card-title">Cómo evitar una doble reserva en Airbnb, Booking y otros canales</p><p class="small">Por qué pasan, cómo detectarlas a tiempo y qué hacer si ya ha ocurrido.</p></article><article class="bl-card" data-reveal="tilt" style="--r:-.6deg;--d:0.24s"><span class="sticker">En preparación</span><p class="meta">Sincronización de calendarios</p><p class="card-title">Airbnb calendar sync: how to sync Airbnb and Booking.com</p><p class="small">The same guide in English, for hosts who search in English.</p></article></div></div></section><section class="section block block--bosque" aria-labelledby="h-c"><div class="wrap"><h2 id="h-c" class="sec-title scrub">Categorías</h2><div class="bl-cats">
+<div class="bl-cat" data-reveal><h3>Sincronización de calendarios</h3><p>iCal, channel manager y cómo se mantienen al día todos tus canales.</p></div>
+<div class="bl-cat" data-reveal style="--d:.1s"><h3>Dobles reservas</h3><p>Por qué ocurren y cómo se evitan, con casos reales de alojamientos.</p></div>
+<div class="bl-cat" data-reveal style="--d:.2s"><h3>Comunicación con huéspedes</h3><p>Plantillas, mensajes automáticos y llegadas sin sobresaltos.</p></div></div>
+<p class="note" style="margin-top:2.5rem">mientras tanto: <a class="textlink" href="../comparativa/index.html">la comparativa</a> o <a class="textlink" href="../como-funciona/index.html">cómo funciona</a></p></div></section><section class="section block block--lima"><div class="wrap"><div class="grid"><div class="c-8"><p class="bl-cta scrub">¿Qué guía te falta?</p></div><div class="c-4 end"><p>Dinos qué problema tienes con tus reservas y lo convertimos en una guía.</p><div class="btn-row"><a class="btn" href="../contacto/index.html">Escríbenos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></div></section>
 </main>
-<footer class="ftr"><div class="wrap">
-<nav aria-label="Pie de página"><ul><li><a href="/">Inicio</a></li><li><a href="/como-funciona/">Cómo funciona</a></li><li><a href="/funciones/">Funciones</a></li><li><a href="/integraciones/">Integraciones</a></li><li><a href="/precios/">Precios</a></li><li><a href="/comparativa/">Comparativa</a></li><li><a href="/blog/">Blog</a></li></ul></nav>
-<p><strong>Sincro Lab</strong> · <a href="mailto:hola@sincro-lab.com">hola@sincro-lab.com</a></p>
-<p>Aviso legal, privacidad y cookies: <mark class="tbc">[A CONFIRMAR: páginas legales y titular]</mark></p>
-<p>© 2026 Sincro Lab</p>
-</div></footer>
-<script src="/js/main.js"></script>
+<footer class="site-footer">
+<div class="wrap">
+<p class="hand">Hecho en Granada para anfitriones de todas partes.</p>
+<div class="foot-big" aria-hidden="true">Sincro Lab</div>
+</div>
+<div class="foot-menu">
+<div class="wrap">
+<div class="foot-grid">
+<div><p class="foot-title">Qué es</p><p style="max-width:36ch">Un calendario para tus reservas de Airbnb, Booking y muchos canales más, para apartamentos turísticos y hoteles. Sin dobles reservas.</p></div>
+<div><p class="foot-title">Capítulos</p><ul><li><a href="../index.html">Inicio</a></li><li><a href="../como-funciona/index.html">Cómo funciona</a></li><li><a href="../funciones/index.html">Funciones</a></li><li><a href="../integraciones/index.html">Integraciones</a></li><li><a href="../precios/index.html">Precios</a></li><li><a href="../comparativa/index.html">Comparativa</a></li><li><a href="../quienes-somos/index.html">Quiénes somos</a></li><li><a href="../blog/index.html">Blog</a></li></ul></div>
+<div><p class="foot-title">Aparte</p><ul><li><a href="../contacto/index.html">Contacto</a></li><li><a href="../aviso-legal/index.html">Aviso legal</a></li><li><a href="../privacidad/index.html">Política de privacidad</a></li><li><a href="../cookies/index.html">Política de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener">Entrar a la app</a></li></ul></div>
+</div>
+<p class="foot-sign">Hecho con amor por <a href="https://jorgelaborda.es" rel="noopener">Jorge Laborda</a></p>
+<div class="foot-small"><span>© 2026 Sincro Lab · Granada</span><span class="foot-trust">Copias de seguridad externas · Datos dentro de Europa · Seguridad cuidada al máximo</span></div>
+</div>
+</div>
+</footer>
+<script src="../js/main.js" defer></script>
 </body>
 </html>

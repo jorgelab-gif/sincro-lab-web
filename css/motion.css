@@ -1,0 +1,32 @@
+/* Movimiento: revelado, trazos que se dibujan, efectos ligados al scroll.
+   Con prefers-reduced-motion todo queda quieto y visible. */
+.js [data-reveal]{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js [data-reveal]:not(.is-in):not(.stamp){opacity:0;transform:translateY(2.2rem)}
+.js [data-reveal="left"]:not(.is-in){transform:translateX(-3rem)}
+.js [data-reveal="right"]:not(.is-in){transform:translateX(3rem)}
+.js [data-reveal="tilt"]:not(.is-in){transform:translateY(2rem) rotate(var(--r0,4deg))}
+.hang{transform-origin:50% 0;animation:swing 6s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(var(--r,-2deg))}to{transform:rotate(calc(var(--r,-2deg)*-1))}}
+
+/* Efectos ligados al scroll: CSS scroll-timeline donde existe; el JS rellena --sy y --p donde no */
+.chapter-num{transform:translateY(calc(var(--sy,0)*-.12px))}
+@supports (animation-timeline:scroll()){
+  .progress{animation:grow linear both;animation-timeline:scroll(root);transform:scaleX(0)}
+  @keyframes grow{to{transform:scaleX(1)}}
+  .chapter-num{transform:none;animation:drift linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+  @keyframes drift{to{transform:translateY(-22%) rotate(-4deg)}}
+  .scrub{animation:scrub linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  @keyframes scrub{from{transform:translateX(-10%) skewX(-6deg);opacity:.25}to{transform:none;opacity:1}}
+  .scrub--r{animation-name:scrub-r}
+  @keyframes scrub-r{from{transform:translateX(10%) skewX(6deg);opacity:.25}to{transform:none;opacity:1}}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js [data-reveal]:not(.is-in){opacity:1!important;transform:none!important}
+  .js .stamp[data-reveal]:not(.is-in){transform:rotate(var(--r,-12deg))!important;opacity:.95!important}
+  .js .draw:not(.is-in) .d{stroke-dashoffset:0!important}
+  .chapter-num{transform:none!important}
+  .progress{display:none}
+  .ticker-track{width:auto}.ticker-track span:not(:first-child){display:none}.ticker-track span{white-space:normal}
+}

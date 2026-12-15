@@ -1,1 +1,10 @@
-.tw{overflow-x:auto;margin:1rem 0;border:1px solid #d5e2e5;border-radius:.6rem}table{border-collapse:collapse;width:100%;min-width:42rem;font-size:.92rem}caption{text-align:left;padding:.75rem;font-weight:600;color:#0f2f3a}th,td{padding:.6rem .75rem;border-top:1px solid #e3edef;text-align:left;vertical-align:top}thead th{background:#e6f0f2}tr.me th,tr.me td{background:#fff8e1}
+.tbl-wrap{position:relative;overflow-x:auto;border:var(--line) solid var(--ink);background:var(--paper);color:var(--ink);box-shadow:10px 10px 0 var(--ink)}
+.tbl{width:100%;min-width:44rem;border-collapse:collapse;font-size:var(--t-s)}
+.tbl caption{text-align:left;padding:1rem;font-family:var(--f-mono);font-size:var(--t-xs);letter-spacing:.08em;text-transform:uppercase;border-bottom:var(--line) solid var(--ink)}
+.tbl th,.tbl td{padding:.9rem 1rem;text-align:left;vertical-align:top;border-bottom:2px solid var(--ink)}
+.tbl thead th{font-family:var(--f-display);font-size:1.15rem;font-weight:800;background:var(--ink);color:var(--paper)}
+.tbl tbody th{font-weight:700;width:22%}
+.tbl td.si::before,.tbl td.no::before,.tbl td.mid::before{font-family:var(--f-display);font-weight:900;font-size:1.3rem;margin-right:.4rem}
+.tbl td.si::before{content:"✓";color:#0B6B2E}.tbl td.no::before{content:"✗";color:var(--tomate-d)}.tbl td.mid::before{content:"~";color:var(--cobalto)}
+.tbl .us{background:var(--lima)}
+.tbl tr:last-child>*{border-bottom:0}
