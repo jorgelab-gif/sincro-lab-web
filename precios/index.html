@@ -114,7 +114,7 @@ $('sl-cta').textContent=custom?'Pedir presupuesto a medida':'Contactar ya con es
 $('sl-cta').href='../contacto/?'+new URLSearchParams({unidades:sel.dataset.label,num:sel.dataset.units,servicios:sv.join(', ')||'Ninguno',alta:it,cuota:mt,pack:sv.length===3?'si':'no'}).toString()}
 t.forEach(function(x){x.addEventListener('click',function(){t.forEach(function(y){y.setAttribute('aria-pressed','false');y.classList.add('btn--ghost')});x.setAttribute('aria-pressed','true');x.classList.remove('btn--ghost');sel=x;u()})});
 [cm,w,se].forEach(function(c){c.addEventListener('change',u)});u()})();
-<\/script>
+</script>
 <section class="section block block--paper" aria-labelledby="h-extra"><div class="wrap"><h2 id="h-extra" class="sec-title sec-title--wide scrub">Alta, servicios extra y Pack completo</h2>
 <p class="lede" data-reveal style="max-width:48ch;margin-bottom:1rem">Todo + IVA y sin compromiso de permanencia: puedes darte de baja cuando quieras.</p>
 <div class="price-strip" data-reveal>
