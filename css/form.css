@@ -2,8 +2,8 @@
 .form{display:grid;gap:1.25rem;max-width:40rem}
 .field{display:grid;gap:.4rem}
 .field label{font-weight:700}
-.field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=number],.field textarea{font:inherit;font-size:var(--t-m);width:100%;padding:.85rem 1rem;background:#fff;color:var(--ink);border:var(--line) solid var(--ink);border-radius:var(--radius);box-shadow:5px 5px 0 var(--ink)}
-.field input:focus-visible,.field textarea:focus-visible{outline:4px solid var(--cobalto);outline-offset:2px;box-shadow:5px 5px 0 var(--ink)}
+.field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=number],.field select,.field textarea{font:inherit;font-size:var(--t-m);width:100%;padding:.85rem 1rem;background:#fff;color:var(--ink);border:var(--line) solid var(--ink);border-radius:var(--radius);box-shadow:5px 5px 0 var(--ink)}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:4px solid var(--cobalto);outline-offset:2px;box-shadow:5px 5px 0 var(--ink)}
 .field textarea{resize:vertical;min-height:9rem}
 .req{color:var(--tomate-d);font-weight:700}
 .opt,.hint{font-weight:400;font-size:var(--t-s);opacity:.85}

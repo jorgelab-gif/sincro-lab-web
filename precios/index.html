@@ -111,7 +111,7 @@ var it=impl?'Desde '+impl+' € + IVA':'0 €',mt=m+' €/mes + IVA';
 if(custom&&cm.checked){it='Plan a medida';mt='Plan a medida (migración asistida) — pídenos presupuesto'}
 $('sl-impl').textContent=it;$('sl-month').textContent=mt;$('sl-save').textContent=save;
 $('sl-cta').textContent=custom?'Pedir presupuesto a medida':'Contactar ya con estos datos';
-$('sl-cta').href='../contacto/?'+new URLSearchParams({unidades:sel.dataset.label,num:sel.dataset.units,servicios:sv.join(', ')||'Ninguno',alta:it,cuota:mt,pack:sv.length===3?'si':'no'}).toString()}
+$('sl-cta').href='../contacto/?'+new URLSearchParams({unidades:sel.dataset.label,num:sel.dataset.units,servicios:sv.join(', ')||'Ninguno',alta:it,cuota:mt,pack:sv.length===3?'si':'no',tipo:new URLSearchParams(location.search).get('tipo')||''}).toString()}
 t.forEach(function(x){x.addEventListener('click',function(){t.forEach(function(y){y.setAttribute('aria-pressed','false');y.classList.add('btn--ghost')});x.setAttribute('aria-pressed','true');x.classList.remove('btn--ghost');sel=x;u()})});
 [cm,w,se].forEach(function(c){c.addEventListener('change',u)});u()})();
 </script>

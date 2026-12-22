@@ -76,7 +76,13 @@
 <div class="field field--hp" aria-hidden="true"><label for="f-honey">No rellenes este campo</label><input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
 <div class="field"><label for="f-nombre">Nombre <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-nombre" name="nombre" autocomplete="name" required></div>
 <div class="field"><label for="f-email">Correo electrónico <span class="req" aria-hidden="true">*</span></label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
-<div class="field"><label for="f-tel">Teléfono <span class="opt">(opcional)</span></label><input type="tel" id="f-tel" name="telefono" autocomplete="tel"></div>
+<div class="field"><label for="f-tel">Teléfono / WhatsApp <span class="opt">(recomendado)</span></label><input type="tel" id="f-tel" name="telefono" autocomplete="tel"></div>
+<div class="field"><label for="f-alojamiento">Nombre del alojamiento o empresa <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-alojamiento" name="alojamiento" autocomplete="organization" required></div>
+<div class="field"><label for="f-tipo">Tipo de alojamiento</label><select id="f-tipo" name="tipo"><option value="">Elige una opción</option><option value="hotel">Hotel</option><option value="hotel-boutique">Hotel boutique</option><option value="camping">Camping</option><option value="glamping">Glamping</option><option value="gestor-vut">Gestor de apartamentos / VUT</option><option value="casa-rural">Casa rural</option><option value="otro">Otro</option></select></div>
+<div class="field"><label for="f-web">Web actual <span class="opt">(opcional)</span></label><input type="text" id="f-web" name="web" inputmode="url" autocomplete="url" placeholder="https://..."></div>
+<div class="field"><label for="f-pais">País y ciudad</label><input type="text" id="f-pais" name="pais" autocomplete="country-name" placeholder="España, Granada"></div>
+<div class="field"><label for="f-idioma">Idioma preferido</label><select id="f-idioma" name="idioma"><option value="Español" selected>Español</option><option value="Inglés">Inglés</option><option value="Otro">Otro</option></select></div>
+<div class="field"><label for="f-canales">Canales que usas ahora <span class="opt">(opcional)</span></label><input type="text" id="f-canales" name="canales" placeholder="Booking, Airbnb, web propia..."></div>
 <div class="field"><label for="f-aloj">Número de alojamientos <span class="req" aria-hidden="true">*</span></label><input type="number" id="f-aloj" name="alojamientos" min="1" max="999" inputmode="numeric" required><span class="hint">Apartamentos, habitaciones o tipos de habitación.</span></div>
 <div class="field"><label for="f-msg">Mensaje <span class="req" aria-hidden="true">*</span></label><textarea id="f-msg" name="mensaje" rows="6" required></textarea></div>
 <div class="field field--check"><input type="checkbox" id="f-priv" name="acepta_privacidad" value="Sí" required><label for="f-priv">He leído la <a href="../privacidad/index.html">política de privacidad</a> y acepto que se usen mis datos para responder a mi consulta. <span class="req" aria-hidden="true">*</span></label></div>
@@ -107,10 +113,10 @@
 </footer>
 <script src="../js/main.js" defer></script>
 <script>
-(function(){var p=new URLSearchParams(location.search);if(!p.get('unidades'))return;
+(function(){var p=new URLSearchParams(location.search);if(!p.get('unidades')&&!p.get('tipo'))return;
 var a=document.getElementById('f-aloj'),m=document.getElementById('f-msg');
-if(a&&p.get('num'))a.value=p.get('num');
-if(m&&!m.value)m.value='Hola, he usado la calculadora de precios y me interesa:\n- Unidades: '+p.get('unidades')+'\n- Servicios: '+(p.get('servicios')||'')+(p.get('pack')==='si'?' (Pack completo)':'')+'\n- Implementación estimada: '+(p.get('alta')||'')+'\n- Cuota mensual (sin permanencia): '+(p.get('cuota')||'')+'\n\nMe gustaría ponerlo en marcha.';})();
+if(a&&p.get('num'))a.value=p.get('num');var tp=document.getElementById('f-tipo');if(tp&&p.get('tipo'))tp.value=p.get('tipo');
+if(m&&!m.value&&p.get('unidades'))m.value='Hola, he usado la calculadora de precios y me interesa:\n- Unidades: '+p.get('unidades')+'\n- Servicios: '+(p.get('servicios')||'')+(p.get('pack')==='si'?' (Pack completo)':'')+'\n- Implementación estimada: '+(p.get('alta')||'')+'\n- Cuota mensual (sin permanencia): '+(p.get('cuota')||'')+'\n\nMe gustaría ponerlo en marcha.';})();
 </script>
 </body>
 </html>
