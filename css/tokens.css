@@ -54,3 +54,5 @@
 .ch-hoteles{--ch-pop:var(--lima);--ch-bg:var(--cobalto);--ch-fg:var(--paper);--ch-accent:var(--lima)}
 .ch-campings{--ch-pop:var(--lima);--ch-bg:var(--bosque);--ch-fg:var(--paper);--ch-accent:var(--lima)}
 .ch-glamping{--ch-pop:var(--mostaza);--ch-bg:var(--ciruela);--ch-fg:var(--paper);--ch-accent:var(--mostaza)}
+.ch-hoteles-boutique{--ch-pop:var(--rosa);--ch-bg:var(--ciruela);--ch-fg:var(--paper);--ch-accent:var(--rosa)}
+.ch-gestores{--ch-pop:var(--tomate);--ch-bg:var(--tomate);--ch-fg:var(--ink);--ch-accent:var(--ink)}
