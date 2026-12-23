@@ -45,7 +45,7 @@
   /* Formulario: la página de gracias se calcula según el dominio donde esté publicada la web */
   var next = document.getElementById("f-next");
   if (next && /^https?:$/.test(window.location.protocol)) {
-    next.value = window.location.origin + "/gracias/";
+    next.value = window.location.origin + (next.getAttribute("data-thanks-path") || "/gracias/");
   }
 
   /* Alternativa para navegadores sin scroll-timeline: progreso y paralaje con rAF */

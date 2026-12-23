@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /gracias/
+Disallow: /en/thanks/
+Disallow: /fr/merci/
+Disallow: /pt/obrigado/
 
 Sitemap: https://sincro-lab.com/sitemap.xml

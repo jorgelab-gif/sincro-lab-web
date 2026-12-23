@@ -1,20 +1,547 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sincro-lab.com/</loc></url>
-  <url><loc>https://sincro-lab.com/hoteles/</loc></url>
-  <url><loc>https://sincro-lab.com/hoteles-boutique/</loc></url>
-  <url><loc>https://sincro-lab.com/campings/</loc></url>
-  <url><loc>https://sincro-lab.com/glamping/</loc></url>
-  <url><loc>https://sincro-lab.com/gestores-apartamentos-turisticos/</loc></url>
-  <url><loc>https://sincro-lab.com/como-funciona/</loc></url>
-  <url><loc>https://sincro-lab.com/funciones/</loc></url>
-  <url><loc>https://sincro-lab.com/integraciones/</loc></url>
-  <url><loc>https://sincro-lab.com/precios/</loc></url>
-  <url><loc>https://sincro-lab.com/comparativa/</loc></url>
-  <url><loc>https://sincro-lab.com/quienes-somos/</loc></url>
-  <url><loc>https://sincro-lab.com/blog/</loc></url>
-  <url><loc>https://sincro-lab.com/contacto/</loc></url>
-  <url><loc>https://sincro-lab.com/aviso-legal/</loc></url>
-  <url><loc>https://sincro-lab.com/privacidad/</loc></url>
-  <url><loc>https://sincro-lab.com/cookies/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sincro-lab.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/como-funciona/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comment-ca-marche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/como-funciona/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comment-ca-marche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/como-funciona/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/comment-ca-marche/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comment-ca-marche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/como-funciona/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/como-funciona/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comment-ca-marche/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/como-funciona/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/funciones/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/funciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/fonctionnalites/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/funcionalidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/funciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/features/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/funciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/fonctionnalites/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/funcionalidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/funciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/fonctionnalites/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/funciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/fonctionnalites/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/funcionalidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/funciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/funcionalidades/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/funciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/fonctionnalites/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/funcionalidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/funciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/integraciones/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/integraciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/integracoes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/integraciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/integrations/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/integraciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/integracoes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/integraciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/integrations/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/integraciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/integracoes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/integraciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/integracoes/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/integraciones/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/integracoes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/integraciones/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/precios/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/precios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/precos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/precios/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/precios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/precos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/precios/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/tarifs/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/precios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/precos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/precios/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/precos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/precios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/precos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/precios/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/comparativa/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/comparativa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/comparison/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comparatif/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/comparativo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/comparativa/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/comparison/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/comparativa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/comparison/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comparatif/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/comparativo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/comparativa/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/comparatif/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/comparativa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/comparison/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comparatif/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/comparativo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/comparativa/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/comparativo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/comparativa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/comparison/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/comparatif/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/comparativo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/comparativa/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/quienes-somos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/quem-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/quem-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/a-propos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/quem-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/quem-somos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/quem-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/contacto/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/contacto/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/contacto/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/contacto/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/hoteles/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/hoteis/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/hoteles-boutique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/boutique-hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles-boutique/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/boutique-hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/boutique-hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles-boutique/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/hotels-boutique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/boutique-hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles-boutique/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/hoteis-boutique/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/hoteles-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/boutique-hotels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/hotels-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/hoteis-boutique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/hoteles-boutique/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/campings/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/campings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/campsites/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/campings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/parques-campismo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/campings/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/campsites/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/campings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/campsites/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/campings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/parques-campismo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/campings/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/campings/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/campings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/campsites/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/campings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/parques-campismo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/campings/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/parques-campismo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/campings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/campsites/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/campings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/parques-campismo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/campings/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/glamping/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/glamping/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/glamping/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/glamping/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/glamping/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/glamping/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/glamping/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/glamping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/glamping/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/gestores-apartamentos-turisticos/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/vacation-rental-managers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/gestionnaires-locations-vacances/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/gestores-alojamento-local/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/vacation-rental-managers/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/vacation-rental-managers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/gestionnaires-locations-vacances/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/gestores-alojamento-local/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/gestionnaires-locations-vacances/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/vacation-rental-managers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/gestionnaires-locations-vacances/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/gestores-alojamento-local/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/gestores-alojamento-local/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/vacation-rental-managers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/gestionnaires-locations-vacances/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/gestores-alojamento-local/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/gestores-apartamentos-turisticos/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/aviso-legal/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/legal-notice/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/aviso-legal/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/legal-notice/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/legal-notice/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/aviso-legal/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/mentions-legales/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/legal-notice/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/aviso-legal/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/aviso-legal/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/legal-notice/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/aviso-legal/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/politique-confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/politica-privacidade/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/cookie-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/cookie-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/cookie-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/politique-cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/cookie-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/cookies/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/politica-cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/cookie-policy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/politique-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/cookies/"/>
+  </url>
 </urlset>
