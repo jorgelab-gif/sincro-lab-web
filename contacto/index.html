@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <title>Contacto | Sincro Lab</title>
 <meta name="description" content="Cuéntanos cuántos alojamientos tienes y en qué canales vendes. Te respondemos con una propuesta clara. Formulario de contacto de Sincro Lab.">
 <link rel="canonical" href="https://sincro-lab.com/contacto/">
@@ -42,7 +44,7 @@
 <link rel="stylesheet" href="../css/table.css">
 <link rel="stylesheet" href="../css/motion.css">
 <link rel="stylesheet" href="../css/page-contacto.css">
-<script>document.documentElement.className+=" js"</script>
+<script src="/js/boot.js"></script>
 </head>
 <body class="ch ch-contacto" data-chapter="00">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></svg>
@@ -62,7 +64,7 @@
 <li><a href="../comparativa/index.html"><small>06</small>Comparativa</a></li>
 <li><a href="../quienes-somos/index.html"><small>07</small>Quiénes somos</a></li>
 <li><a href="../blog/index.html"><small>08</small>Blog</a></li>
-<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener">Entrar a la app</a></li>
+<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener noreferrer">Entrar a la app</a></li>
 </ul></nav>
 </div>
 </header>
@@ -74,29 +76,31 @@
 <p class="lede">Rellena el formulario y te respondemos con una propuesta clara. También puedes escribirnos al correo.</p>
 </div></div></div>
 </section><section class="section block block--paper" aria-labelledby="h-f"><div class="wrap"><div class="grid">
-<div class="c-7"><h2 id="h-f" class="sec-title" data-reveal>Escríbenos</h2><form class="form" action="https://formsubmit.co/hola@jorgelaborda.es" method="POST" id="form-contacto">
+<div class="c-7"><h2 id="h-f" class="sec-title" data-reveal>Escríbenos</h2><form class="form" action="#" data-action="https://formsubmit.co/hola@jorgelaborda.es" method="POST" id="form-contacto">
 <input type="hidden" name="_subject" value="Nueva consulta desde la web de Sincro Lab">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="true">
 <input type="hidden" name="_next" value="https://sincro-lab.com/gracias/" id="f-next" data-thanks-path="/gracias/">
 <div class="field field--hp" aria-hidden="true"><label for="f-honey">No rellenes este campo</label><input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
-<div class="field"><label for="f-nombre">Nombre <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-nombre" name="nombre" autocomplete="name" required></div>
-<div class="field"><label for="f-email">Correo electrónico <span class="req" aria-hidden="true">*</span></label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
-<div class="field"><label for="f-tel">Teléfono / WhatsApp <span class="opt">(recomendado)</span></label><input type="tel" id="f-tel" name="telefono" autocomplete="tel"></div>
-<div class="field"><label for="f-alojamiento">Nombre del alojamiento o empresa <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-alojamiento" name="alojamiento" autocomplete="organization" required></div>
+<div class="field field--hp" aria-hidden="true"><label for="f-fax">Company fax</label><input type="text" id="f-fax" name="company_fax" tabindex="-1" autocomplete="off"></div>
+<div class="field"><label for="f-nombre">Nombre <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-nombre" name="nombre" maxlength="100" autocomplete="name" required></div>
+<div class="field"><label for="f-email">Correo electrónico <span class="req" aria-hidden="true">*</span></label><input type="email" id="f-email" name="email" maxlength="150" autocomplete="email" required></div>
+<div class="field"><label for="f-tel">Teléfono / WhatsApp <span class="opt">(recomendado)</span></label><input type="tel" id="f-tel" name="telefono" maxlength="30" autocomplete="tel"></div>
+<div class="field"><label for="f-alojamiento">Nombre del alojamiento o empresa <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-alojamiento" name="alojamiento" maxlength="120" autocomplete="organization" required></div>
 <div class="field"><label for="f-tipo">Tipo de alojamiento</label><select id="f-tipo" name="tipo"><option value="">Elige una opción</option><option value="hotel">Hotel</option><option value="hotel-boutique">Hotel boutique</option><option value="camping">Camping</option><option value="glamping">Glamping</option><option value="gestor-vut">Gestor de apartamentos / VUT</option><option value="casa-rural">Casa rural</option><option value="otro">Otro</option></select></div>
-<div class="field"><label for="f-web">Web actual <span class="opt">(opcional)</span></label><input type="text" id="f-web" name="web" inputmode="url" autocomplete="url" placeholder="https://..."></div>
-<div class="field"><label for="f-pais">País y ciudad</label><input type="text" id="f-pais" name="pais" autocomplete="country-name" placeholder="España, Granada"></div>
+<div class="field"><label for="f-web">Web actual <span class="opt">(opcional)</span></label><input type="text" id="f-web" name="web" maxlength="200" inputmode="url" autocomplete="url" placeholder="https://..."></div>
+<div class="field"><label for="f-pais">País y ciudad</label><input type="text" id="f-pais" name="pais" maxlength="100" autocomplete="country-name" placeholder="España, Granada"></div>
 <div class="field"><label for="f-idioma">Idioma preferido</label><select id="f-idioma" name="idioma"><option value="Español" selected>Español</option><option value="Inglés">Inglés</option><option value="Francés">Francés</option><option value="Portugués">Portugués</option><option value="Otro">Otro</option></select></div>
-<div class="field"><label for="f-canales">Canales que usas ahora <span class="opt">(opcional)</span></label><input type="text" id="f-canales" name="canales" placeholder="Booking, Airbnb, web propia..."></div>
+<div class="field"><label for="f-canales">Canales que usas ahora <span class="opt">(opcional)</span></label><input type="text" id="f-canales" name="canales" maxlength="200" placeholder="Booking, Airbnb, web propia..."></div>
 <div class="field"><label for="f-aloj">Número de alojamientos <span class="req" aria-hidden="true">*</span></label><input type="number" id="f-aloj" name="alojamientos" min="1" max="999" inputmode="numeric" required><span class="hint">Apartamentos, habitaciones o tipos de habitación.</span></div>
-<div class="field"><label for="f-msg">Mensaje <span class="req" aria-hidden="true">*</span></label><textarea id="f-msg" name="mensaje" rows="6" required></textarea></div>
+<div class="field"><label for="f-msg">Mensaje <span class="req" aria-hidden="true">*</span></label><textarea id="f-msg" name="mensaje" maxlength="3000" rows="6" required></textarea></div>
 <div class="field field--check"><input type="checkbox" id="f-priv" name="acepta_privacidad" value="Sí" required><label for="f-priv">He leído la <a href="../privacidad/index.html">política de privacidad</a> y acepto que se usen mis datos para responder a mi consulta. <span class="req" aria-hidden="true">*</span></label></div>
 <p class="fine">Responsable: Jorge Laborda. Finalidad: responder a tu consulta. Tus datos se envían a nuestro correo a través de FormSubmit. Puedes ejercer tus derechos escribiendo a hola@jorgelaborda.es. Más información en la <a href="../privacidad/index.html">política de privacidad</a>.</p>
+<p class="form-msg" id="f-status" role="alert" aria-live="polite" hidden></p>
 <button class="btn" type="submit">Enviar mensaje <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </form></div>
 <div class="c-5 ct-side"><div class="ct-fig" data-reveal="tilt" role="img" aria-label="Sobre con un sello dibujado a mano"><svg class="ill" viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true"><g class="rough"><rect x="20" y="60" width="380" height="250" class="fl-paper"/><path class="ln d" style="--len:514" d="M17.4 60.7 Q208.9 63.3 403.9 60.3"/><path class="ln d" style="--len:345" d="M400.8 57.1 Q400.1 187.0 399.9 313.1"/><path class="ln d" style="--len:514" d="M403.5 310.3 Q208.1 309.1 17.2 310.1"/><path class="ln d" style="--len:345" d="M19.4 313.7 Q18.4 185.0 19.4 56.8"/><path class="ln d" style="--len:326" d="M17.2 58.7 Q117.4 131.5 211.8 202.2"/><path class="ln d" style="--len:326" d="M401.9 57.4 Q305.1 129.0 208.1 201.8"/><path class="ln ln--thin d" style="--len:278" d="M18.1 312.5 Q96.2 246.8 172.3 177.4"/><path class="ln ln--thin d" style="--len:278" d="M403.2 311.4 Q326.4 245.7 247.0 179.0"/><rect x="310" y="76" width="70" height="80" class="fl-tomate"/><path class="ln" style="--len:111" d="M307.1 75.6 Q345.8 74.9 383.3 75.9"/><path class="ln" style="--len:124" d="M380.6 73.0 Q381.3 116.1 380.5 158.1"/><path class="ln" style="--len:111" d="M382.1 155.9 Q343.5 155.9 307.2 155.6"/><path class="ln" style="--len:124" d="M310.2 159.2 Q311.6 115.7 310.2 72.2"/><text x="345" y="125" font-size="28" text-anchor="middle">€</text><text x="60" y="290" font-size="26" style="fill:var(--cobalto)">cuéntanos tu alojamiento</text></g></svg></div>
-<div class="card card--note" data-reveal><h2 class="ct-h2">Otras formas de contactar</h2><p>Correo: <a class="textlink" href="mailto:hola@jorgelaborda.es">hola@jorgelaborda.es</a></p><p>Estamos en Granada, España.</p><p>¿Ya eres cliente? Abre una incidencia desde el apartado de soporte de <a class="textlink" href="https://app.sincro-lab.com" rel="noopener">la app</a>.</p></div></div>
+<div class="card card--note" data-reveal><h2 class="ct-h2">Otras formas de contactar</h2><p>Correo: <a class="textlink" href="mailto:hola@jorgelaborda.es">hola@jorgelaborda.es</a></p><p>Estamos en Granada, España.</p><p>¿Ya eres cliente? Abre una incidencia desde el apartado de soporte de <a class="textlink" href="https://app.sincro-lab.com" rel="noopener noreferrer">la app</a>.</p></div></div>
 </div></div></section>
 </main>
 <footer class="site-footer">
@@ -110,19 +114,14 @@
 <div><p class="foot-title">Qué es</p><p style="max-width:36ch">Un calendario para tus reservas de Airbnb, Booking y muchos canales más, para apartamentos turísticos, hoteles, casas rurales y glampings. Sin dobles reservas.</p></div>
 <div><p class="foot-title">Capítulos</p><ul><li><a href="../index.html">Inicio</a></li><li><a href="../como-funciona/index.html">Cómo funciona</a></li><li><a href="../funciones/index.html">Funciones</a></li><li><a href="../integraciones/index.html">Integraciones</a></li><li><a href="../precios/index.html">Precios</a></li><li><a href="../comparativa/index.html">Comparativa</a></li><li><a href="../quienes-somos/index.html">Quiénes somos</a></li><li><a href="../blog/index.html">Blog</a></li></ul></div>
 <div><p class="foot-title">Soluciones</p><ul><li><a href="../hoteles/">Hoteles y hostales</a></li><li><a href="../hoteles-boutique/">Hoteles boutique</a></li><li><a href="../campings/">Campings</a></li><li><a href="../glamping/">Glamping y cabañas</a></li><li><a href="../gestores-apartamentos-turisticos/">Gestores de apartamentos</a></li></ul></div>
-<div><p class="foot-title">Aparte</p><ul><li><a href="../contacto/index.html">Contacto</a></li><li><a href="../aviso-legal/index.html">Aviso legal</a></li><li><a href="../privacidad/index.html">Política de privacidad</a></li><li><a href="../cookies/index.html">Política de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener">Entrar a la app</a></li></ul></div>
+<div><p class="foot-title">Aparte</p><ul><li><a href="../contacto/index.html">Contacto</a></li><li><a href="../aviso-legal/index.html">Aviso legal</a></li><li><a href="../privacidad/index.html">Política de privacidad</a></li><li><a href="../cookies/index.html">Política de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener noreferrer">Entrar a la app</a></li></ul></div>
 </div>
-<p class="foot-sign">Hecho con amor por <a href="https://jorgelaborda.es" rel="noopener">Jorge Laborda</a></p>
+<p class="foot-sign">Hecho con amor por <a href="https://jorgelaborda.es" rel="noopener noreferrer">Jorge Laborda</a></p>
 <div class="foot-small"><span>© 2026 Sincro Lab · Granada</span><span class="foot-trust">Copias de seguridad externas · Datos dentro de Europa · Seguridad cuidada al máximo</span></div>
 </div>
 </div>
 </footer>
 <script src="../js/main.js" defer></script>
-<script>
-(function(){var p=new URLSearchParams(location.search);if(!p.get('unidades')&&!p.get('tipo'))return;
-var a=document.getElementById('f-aloj'),m=document.getElementById('f-msg');
-if(a&&p.get('num'))a.value=p.get('num');var tp=document.getElementById('f-tipo');if(tp&&p.get('tipo'))tp.value=p.get('tipo');
-if(m&&!m.value&&p.get('unidades'))m.value='Hola, he usado la calculadora de precios y me interesa:\n- Unidades: '+p.get('unidades')+'\n- Servicios: '+(p.get('servicios')||'')+(p.get('pack')==='si'?' (Pack completo)':'')+'\n- Implementación estimada: '+(p.get('alta')||'')+'\n- Cuota mensual (sin permanencia): '+(p.get('cuota')||'')+'\n\nMe gustaría ponerlo en marcha.';})();
-</script>
+<script src="/js/contacto.js" defer></script>
 </body>
 </html>

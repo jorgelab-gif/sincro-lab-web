@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <title>Software para gestores de apartamentos turísticos e AL | Sincro Lab</title>
 <meta name="description" content="Software para gestores de apartamentos turísticos, agências de AL e property managers: channel manager para Airbnb, Booking e Vrbo, web, SEO local e motor de reservas desde 39 €/mês.">
 <link rel="canonical" href="https://sincro-lab.com/pt/gestores-alojamento-local/">
@@ -43,7 +45,7 @@
 <link rel="stylesheet" href="/css/motion.css">
 <link rel="stylesheet" href="/css/page-alojamiento.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://sincro-lab.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Gestores de apartamentos turísticos", "item": "https://sincro-lab.com/pt/gestores-alojamento-local/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O Sincro Lab serve para gestores com alojamentos de vários proprietários?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Geres toda a carteira num único painel, com cada alojamento e respetivos bloqueios de proprietário bem identificados."}}, {"@type": "Question", "name": "Conecta com Airbnb, Booking e Vrbo?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, e com muitos outros canais. A disponibilidade sincroniza-se em tempo real para evitar overbooking."}}, {"@type": "Question", "name": "Como se calcula o preço se gerir muitas unidades?", "acceptedAnswer": {"@type": "Answer", "text": "Cada alojamento conta como uma unidade e pagas conforme o teu escalão. Para mais de 50 alojamentos preparamos um plano personalizado."}}, {"@type": "Question", "name": "Ajudam-nos a migrar a carteira sem interromper as reservas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A nossa equipa faz a migração acompanhada contigo, alojamento a alojamento, sem cortes nas tuas vendas."}}, {"@type": "Question", "name": "Fazem também o site e o SEO local da agência?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Preparamos o teu site profissional, trabalhamos o SEO local e configuramos o motor de reservas, com orçamento fechado antes de começar."}}]}]}</script>
-<script>document.documentElement.className+=" js"</script>
+<script src="/js/boot.js"></script>
 </head>
 <body class="ch ch-gestores">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></svg>
@@ -63,7 +65,7 @@
 <li><a href="/pt/comparativo/"><small>06</small>Comparativo</a></li>
 <li><a href="/pt/quem-somos/"><small>07</small>Quem somos</a></li>
 <li><a href="/pt/blog/"><small>08</small>Blog</a></li>
-<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener">Entrar na app</a></li>
+<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener noreferrer">Entrar na app</a></li>
 </ul></nav>
 </div>
 </header>
@@ -174,9 +176,9 @@
 <div><p class="foot-title">O que é</p><p style="max-width:36ch">Um único calendário para todas as suas reservas de Airbnb, Booking.com e mais de 60 canais — para alojamento local, hotéis, parques de campismo e glamping. Sem overbooking.</p></div>
 <div><p class="foot-title">Capítulos</p><ul><li><a href="/pt/">Início</a></li><li><a href="/pt/como-funciona/">Como funciona</a></li><li><a href="/pt/funcionalidades/">Funcionalidades</a></li><li><a href="/pt/integracoes/">Integrações</a></li><li><a href="/pt/precos/">Preços</a></li><li><a href="/pt/comparativo/">Comparativo</a></li><li><a href="/pt/quem-somos/">Quem somos</a></li><li><a href="/pt/blog/">Blog</a></li></ul></div>
 <div><p class="foot-title">Soluções</p><ul><li><a href="/pt/hoteis/">Hotéis e pousadas</a></li><li><a href="/pt/hoteis-boutique/">Hotéis boutique</a></li><li><a href="/pt/parques-campismo/">Parques de campismo</a></li><li><a href="/pt/glamping/">Glamping e cabanas</a></li><li><a href="/pt/gestores-alojamento-local/">Gestores de alojamento local</a></li></ul></div>
-<div><p class="foot-title">Mais</p><ul><li><a href="/pt/contacto/">Contacto</a></li><li><a href="/pt/aviso-legal/">Aviso legal</a></li><li><a href="/pt/politica-privacidade/">Política de privacidade</a></li><li><a href="/pt/politica-cookies/">Política de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener">Entrar na app</a></li></ul></div>
+<div><p class="foot-title">Mais</p><ul><li><a href="/pt/contacto/">Contacto</a></li><li><a href="/pt/aviso-legal/">Aviso legal</a></li><li><a href="/pt/politica-privacidade/">Política de privacidade</a></li><li><a href="/pt/politica-cookies/">Política de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener noreferrer">Entrar na app</a></li></ul></div>
 </div>
-<p class="foot-sign">Feito com carinho por <a href="https://jorgelaborda.es" rel="noopener">Jorge Laborda</a></p>
+<p class="foot-sign">Feito com carinho por <a href="https://jorgelaborda.es" rel="noopener noreferrer">Jorge Laborda</a></p>
 <div class="foot-small"><span>© 2026 Sincro Lab · Granada</span><span class="foot-trust">Cópias de segurança externas · Dados alojados na Europa · Segurança cuidada ao máximo</span></div>
 </div>
 </div>

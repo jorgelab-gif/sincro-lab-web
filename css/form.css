@@ -10,5 +10,7 @@
 .field--check{grid-template-columns:auto 1fr;align-items:start;gap:.75rem}
 .field--check input{width:1.6rem;height:1.6rem;margin-top:.15rem;accent-color:var(--ink)}
 .field--check label{font-weight:400}
-.field--hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.field--hp{position:absolute;left:-9999px;opacity:0;pointer-events:none;height:0;width:0;overflow:hidden}
+.form-msg{margin:0;padding:.75rem 1rem;border:var(--line) solid var(--tomate-d);border-radius:var(--radius);background:#fff5f3;color:var(--tomate-d);font-weight:700}
+.form-msg:empty{display:none}
 .form .btn{justify-self:start;--fg:var(--ink);--bg:var(--lima)}

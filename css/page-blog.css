@@ -15,3 +15,17 @@
 .bl-cat::before{content:"";position:absolute;left:-3px;top:-1.2rem;width:40%;height:1.2rem;border:var(--line) solid var(--lima);border-bottom:0;border-radius:.5rem .5rem 0 0;background:var(--bosque)}
 .bl-cat h3{color:var(--lima);margin-bottom:.6rem}
 .bl-cta{font-family:var(--f-display);font-weight:900;font-size:var(--t-2xl);line-height:.95;max-width:18ch}
+
+/* Artículos y guías largas */
+.bl-featured{margin-top:2rem;display:grid;gap:1.5rem}
+.bl-post{display:grid;gap:1rem;padding:1.75rem;background:var(--paper);border:var(--line) solid var(--ink);border-radius:var(--radius);box-shadow:8px 8px 0 var(--ink)}
+.bl-post h3{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0}
+.bl-meta{font-family:var(--mono);font-size:var(--t-s);text-transform:uppercase;letter-spacing:.04em;opacity:.75;margin:0}
+.article-wrap{max-width:52rem}
+.article-wrap h2{margin-top:2.5rem;margin-bottom:.85rem}
+.article-wrap h3{margin-top:1.75rem;margin-bottom:.5rem}
+.article-wrap p,.article-wrap li{line-height:1.68}
+.article-wrap ul{padding-left:1.35rem;display:grid;gap:.45rem}
+.tldr-box{padding:1.5rem;background:var(--lima);color:var(--ink);border:var(--line) solid var(--ink);border-radius:var(--radius);box-shadow:8px 8px 0 var(--ink);margin-bottom:2rem}
+.tldr-box h2{margin-top:0;font-size:1.35rem}
+.tbl-scroll{overflow-x:auto;margin:1.5rem 0}

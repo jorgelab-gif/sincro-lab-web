@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <title>Tarifs Sincro Lab selon le nombre d’hébergements</title>
 <meta name="description" content="À partir de 39 €/mois pour un hébergement. Tarifs indicatifs selon le nombre d’appartements ou chambres et options choisies. TVA non incluse. Sans engagement.">
 <link rel="canonical" href="https://sincro-lab.com/fr/tarifs/">
@@ -42,7 +44,7 @@
 <link rel="stylesheet" href="/css/table.css">
 <link rel="stylesheet" href="/css/motion.css">
 <link rel="stylesheet" href="/css/page-precios.css">
-<script>document.documentElement.className+=" js"</script>
+<script src="/js/boot.js"></script>
 </head>
 <body class="ch ch-precios" data-chapter="05">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></svg>
@@ -62,7 +64,7 @@
 <li><a href="/fr/comparatif/"><small>06</small>Comparatif</a></li>
 <li><a href="/fr/a-propos/"><small>07</small>À propos</a></li>
 <li><a href="/fr/blog/"><small>08</small>Blog</a></li>
-<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener">Accéder à l'app</a></li>
+<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener noreferrer">Accéder à l'app</a></li>
 </ul></nav>
 </div>
 </header>
@@ -107,20 +109,7 @@
 <p id="sl-save" class="fine" style="opacity:1"></p>
 <div class="btn-row" style="margin-top:1rem"><a class="btn" href="/fr/contact/" id="sl-cta">Contactez-nous avec ces données</a></div></div>
 </div></div></section>
-<script>
-(function(){var t=document.querySelectorAll('#sl-calc-tiers button'),sel=t[0],cm=document.getElementById('sl-cm'),w=document.getElementById('sl-web'),se=document.getElementById('sl-seo');
-function $(i){return document.getElementById(i)}
-function u(){var fee=+sel.dataset.fee,custom=fee===0,impl=0,m=0,save='',sv=[];
-if(cm.checked){impl+=190;m+=custom?0:fee;sv.push('Channel Manager + réservations directes')}if(w.checked){impl+=490;sv.push('Site web pro + moteur de réservation')}if(se.checked){m+=400;sv.push('SEO local')}
-if(sv.length===3){impl=590;if(!custom)m-=49;save='Pack complet appliqué : vous économisez 90 € sur la mise en place'+(custom?'.':' et 49 €/mois.')}
-var it=impl?'Dès '+impl+' € HT':'0 €',mt=m+' €/mois HT';
-if(custom&&cm.checked){it='Offre sur mesure';mt='Offre sur mesure (migration assistée) — demandez un devis'}
-$('sl-impl').textContent=it;$('sl-month').textContent=mt;$('sl-save').textContent=save;
-$('sl-cta').textContent=custom?'Demander un devis sur mesure':'Nous contacter avec ces infos';
-$('sl-cta').href='/fr/contact/?'+new URLSearchParams({unidades:sel.dataset.label,num:sel.dataset.units,servicios:sv.join(', ')||'Aucun',alta:it,cuota:mt,pack:sv.length===3?'si':'no',tipo:new URLSearchParams(location.search).get('tipo')||''}).toString()}
-t.forEach(function(x){x.addEventListener('click',function(){t.forEach(function(y){y.setAttribute('aria-pressed','false');y.classList.add('btn--ghost')});x.setAttribute('aria-pressed','true');x.classList.remove('btn--ghost');sel=x;u()})});
-[cm,w,se].forEach(function(c){c.addEventListener('change',u)});u()})();
-</script>
+<script src="/js/calculadora.js" defer></script>
 <section class="section block block--paper" aria-labelledby="h-extra"><div class="wrap"><h2 id="h-extra" class="sec-title sec-title--wide scrub">Mise en place, services additionnels et Pack complet</h2>
 <p class="lede" data-reveal style="max-width:48ch;margin-bottom:1rem">Tous tarifs HT et sans engagement : vous pouvez résilier à tout moment.</p>
 <div class="price-strip" data-reveal>
@@ -146,9 +135,9 @@ t.forEach(function(x){x.addEventListener('click',function(){t.forEach(function(y
 <div><p class="foot-title">En bref</p><p style="max-width:36ch">Un seul calendrier pour toutes vos réservations Airbnb, Booking.com et plus de 60 canaux — pensé pour les hôtels indépendants, locations saisonnières, campings et glampings. Fini le surbooking.</p></div>
 <div><p class="foot-title">Chapitres</p><ul><li><a href="/fr/">Accueil</a></li><li><a href="/fr/comment-ca-marche/">Comment ça marche</a></li><li><a href="/fr/fonctionnalites/">Fonctionnalités</a></li><li><a href="/fr/integrations/">Intégrations</a></li><li><a href="/fr/tarifs/">Tarifs</a></li><li><a href="/fr/comparatif/">Comparatif</a></li><li><a href="/fr/a-propos/">À propos</a></li><li><a href="/fr/blog/">Blog</a></li></ul></div>
 <div><p class="foot-title">Solutions</p><ul><li><a href="/fr/hotels/">Hôtels et auberges</a></li><li><a href="/fr/hotels-boutique/">Hôtels boutique</a></li><li><a href="/fr/campings/">Campings</a></li><li><a href="/fr/glamping/">Glamping et insolite</a></li><li><a href="/fr/gestionnaires-locations-vacances/">Gestionnaires de locations</a></li></ul></div>
-<div><p class="foot-title">Autres</p><ul><li><a href="/fr/contact/">Contact</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/politique-confidentialite/">Politique de confidentialité</a></li><li><a href="/fr/politique-cookies/">Politique de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener">Accéder à l'app</a></li></ul></div>
+<div><p class="foot-title">Autres</p><ul><li><a href="/fr/contact/">Contact</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/politique-confidentialite/">Politique de confidentialité</a></li><li><a href="/fr/politique-cookies/">Politique de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener noreferrer">Accéder à l'app</a></li></ul></div>
 </div>
-<p class="foot-sign">Fait avec soin par <a href="https://jorgelaborda.es" rel="noopener">Jorge Laborda</a></p>
+<p class="foot-sign">Fait avec soin par <a href="https://jorgelaborda.es" rel="noopener noreferrer">Jorge Laborda</a></p>
 <div class="foot-small"><span>© 2026 Sincro Lab · Grenade</span><span class="foot-trust">Sauvegardes externes · Données hébergées en Europe · Sécurité renforcée</span></div>
 </div>
 </div>

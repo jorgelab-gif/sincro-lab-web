@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <title>Software para campings: web, SEO local, channel manager y motor | Sincro Lab</title>
 <meta name="description" content="Software para campings: web rápida para móvil, SEO local en Google Maps, channel manager para parcelas y bungalows y motor de reservas sin comisiones desde 39 €/mes.">
 <link rel="canonical" href="https://sincro-lab.com/campings/">
@@ -43,7 +45,7 @@
 <link rel="stylesheet" href="../css/motion.css">
 <link rel="stylesheet" href="../css/page-alojamiento.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://sincro-lab.com/"},{"@type":"ListItem","position":2,"name":"Campings","item":"https://sincro-lab.com/campings/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo cuenta Sincro Lab los bungalows y las parcelas de un camping?","acceptedAnswer":{"@type":"Answer","text":"Cada bungalow, cabaña, mobil-home o parcela cuenta como una unidad (y en campings con muchas parcelas equivalentes te ayudamos a estructurar la configuración más cómoda y rentable)."}},{"@type":"Question","name":"¿Puedo conectar mis bungalows a Booking y Airbnb y llevar las parcelas aparte?","acceptedAnswer":{"@type":"Answer","text":"Sí. Tú decides qué unidades publicas en cada portal y cuáles vendes solo de forma directa, viéndolo todo unificado en el mismo calendario."}},{"@type":"Question","name":"¿Nos ayudáis a pasar nuestras reservas actuales sin liarla en temporada?","acceptedAnswer":{"@type":"Answer","text":"Sí. Nuestro equipo hace la migración guiada contigo para trasladar unidades, tarifas y reservas existentes sin cortes ni pérdidas de información."}},{"@type":"Question","name":"¿Incluye también la web del camping y el SEO local en Google Maps?","acceptedAnswer":{"@type":"Answer","text":"Ofrecemos la plataforma de gestión y, si lo necesitas, preparamos tu web profesional, trabajamos tu SEO local en Google Business Profile y configuramos el motor de reservas para tu web con presupuesto cerrado."}},{"@type":"Question","name":"¿Qué pasa si mi camping tiene más de 50 bungalows y parcelas?","acceptedAnswer":{"@type":"Answer","text":"Para campings medianos y grandes de más de 50 unidades ofrecemos un plan a medida con migración asistida y soporte técnico directo en español."}}]}]}</script>
-<script>document.documentElement.className+=" js"</script>
+<script src="/js/boot.js"></script>
 </head>
 <body class="ch ch-campings">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></svg>
@@ -63,7 +65,7 @@
 <li><a href="../comparativa/index.html"><small>06</small>Comparativa</a></li>
 <li><a href="../quienes-somos/index.html"><small>07</small>Quiénes somos</a></li>
 <li><a href="../blog/index.html"><small>08</small>Blog</a></li>
-<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener">Entrar a la app</a></li>
+<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener noreferrer">Entrar a la app</a></li>
 </ul></nav>
 </div>
 </header>
@@ -264,9 +266,9 @@
 <div><p class="foot-title">Qué es</p><p style="max-width:36ch">Un calendario para tus reservas de Airbnb, Booking y muchos canales más, para apartamentos turísticos, hoteles, casas rurales y glampings. Sin dobles reservas.</p></div>
 <div><p class="foot-title">Capítulos</p><ul><li><a href="../index.html">Inicio</a></li><li><a href="../como-funciona/index.html">Cómo funciona</a></li><li><a href="../funciones/index.html">Funciones</a></li><li><a href="../integraciones/index.html">Integraciones</a></li><li><a href="../precios/index.html">Precios</a></li><li><a href="../comparativa/index.html">Comparativa</a></li><li><a href="../quienes-somos/index.html">Quiénes somos</a></li><li><a href="../blog/index.html">Blog</a></li></ul></div>
 <div><p class="foot-title">Soluciones</p><ul><li><a href="../hoteles/">Hoteles y hostales</a></li><li><a href="../hoteles-boutique/">Hoteles boutique</a></li><li><a href="../campings/">Campings</a></li><li><a href="../glamping/">Glamping y cabañas</a></li><li><a href="../gestores-apartamentos-turisticos/">Gestores de apartamentos</a></li></ul></div>
-<div><p class="foot-title">Aparte</p><ul><li><a href="../contacto/index.html">Contacto</a></li><li><a href="../aviso-legal/index.html">Aviso legal</a></li><li><a href="../privacidad/index.html">Política de privacidad</a></li><li><a href="../cookies/index.html">Política de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener">Entrar a la app</a></li></ul></div>
+<div><p class="foot-title">Aparte</p><ul><li><a href="../contacto/index.html">Contacto</a></li><li><a href="../aviso-legal/index.html">Aviso legal</a></li><li><a href="../privacidad/index.html">Política de privacidad</a></li><li><a href="../cookies/index.html">Política de cookies</a></li><li><a href="https://app.sincro-lab.com" rel="noopener noreferrer">Entrar a la app</a></li></ul></div>
 </div>
-<p class="foot-sign">Hecho con amor por <a href="https://jorgelaborda.es" rel="noopener">Jorge Laborda</a></p>
+<p class="foot-sign">Hecho con amor por <a href="https://jorgelaborda.es" rel="noopener noreferrer">Jorge Laborda</a></p>
 <div class="foot-small"><span>© 2026 Sincro Lab · Granada</span><span class="foot-trust">Copias de seguridad externas · Datos dentro de Europa · Seguridad cuidada al máximo</span></div>
 </div>
 </div>

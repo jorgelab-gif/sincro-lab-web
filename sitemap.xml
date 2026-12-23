@@ -544,4 +544,16 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/politica-cookies/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/cookies/"/>
   </url>
+  <url>
+    <loc>https://sincro-lab.com/blog/por-que-elegir-sincro-lab/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/blog/por-que-elegir-sincro-lab/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/blog/why-choose-sincro-lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/blog/por-que-elegir-sincro-lab/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/blog/why-choose-sincro-lab/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/blog/por-que-elegir-sincro-lab/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/blog/why-choose-sincro-lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/blog/por-que-elegir-sincro-lab/"/>
+  </url>
 </urlset>
