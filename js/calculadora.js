@@ -8,7 +8,7 @@
 
   var i18n = {
     es: {
-      cm: "Channel Manager + reservas directas",
+      cm: "Channel Manager + PMS ligero integrado + reservas directas",
       web: "Web profesional + motor de reservas",
       seo: "SEO local",
       none: "Ninguno",
@@ -23,7 +23,7 @@
       contactUrl: "/contacto/"
     },
     en: {
-      cm: "Channel Manager + direct bookings",
+      cm: "Channel Manager + integrated light PMS + direct bookings",
       web: "Professional website + booking engine",
       seo: "Local SEO",
       none: "None",
@@ -38,7 +38,7 @@
       contactUrl: "/en/contact/"
     },
     fr: {
-      cm: "Channel Manager + réservations directes",
+      cm: "Channel Manager + PMS léger intégré + réservations directes",
       web: "Site web pro + moteur de réservation",
       seo: "SEO local",
       none: "Aucun",
@@ -53,7 +53,7 @@
       contactUrl: "/fr/contact/"
     },
     pt: {
-      cm: "Channel Manager + reservas diretas",
+      cm: "Channel Manager + PMS ligeiro integrado + reservas diretas",
       web: "Site profissional + motor de reservas",
       seo: "SEO local",
       none: "Nenhum",
@@ -86,6 +86,10 @@
   var safeTipo = ALLOWED_TYPES.indexOf(rawTipo) !== -1 ? rawTipo : "";
 
   function update() {
+    if (se.checked && !w.checked) {
+      w.checked = true;
+    }
+
     var fee = Number(sel.dataset.fee) || 0;
     var custom = fee === 0;
     var impl = 0;
@@ -140,6 +144,19 @@
     });
   });
 
-  [cm, w, se].forEach(function (cb) { cb.addEventListener("change", update); });
+  cm.addEventListener("change", update);
+  w.addEventListener("change", function () {
+    if (!w.checked && se.checked) {
+      se.checked = false;
+    }
+    update();
+  });
+  se.addEventListener("change", function () {
+    if (se.checked && !w.checked) {
+      w.checked = true;
+    }
+    update();
+  });
+
   update();
 })();

@@ -1,15 +1,16 @@
 # Sincro Lab
 
-> Real-time Channel Manager, commission-free direct booking engine, professional hospitality websites, and Local SEO for hotels, boutique hotels, campsites, glamping sites, rural stays, and vacation rental managers. Public pricing, zero lock-in, EU-hosted data, based in Granada (Spain).
+> Real-time Channel Manager, integrated light PMS (planning, housekeeping, guests & check-in templates), commission-free direct booking engine, professional hospitality websites, and Local SEO for hotels, boutique hotels, campsites, glamping sites, rural stays, and vacation rental managers. Public pricing, zero lock-in, EU-hosted data, based in Granada (Spain).
 
 ## Overview / Resumen
 Sincro Lab (https://sincro-lab.com/) is an all-in-one hospitality operations and direct-booking platform. It eliminates double bookings across Airbnb, Booking.com, Vrbo, Expedia, and other OTAs while helping accommodation owners grow commission-free direct bookings through their own website and Google Local SEO.
 
-Sincro Lab combina cuatro servicios modulares (contratables por separado o en Pack completo con descuento):
-1. **Channel Manager en tiempo real / Real-time Channel Manager**: syncs calendars, rates, and availability across OTAs automatically.
-2. **Motor de reservas directas / Commission-free Booking Engine**: 0% commission per booking.
-3. **Web profesional / Professional Hospitality Website**: mobile-first, SEO-ready, connected to live availability.
-4. **SEO local / Local SEO**: Google Business Profile optimization and local destination search rankings.
+Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre qué puede contratarse suelto y qué es condicional):
+1. **Channel Manager en tiempo real / Real-time Channel Manager** *(standalone / contratable solo)*: syncs calendars, rates, and availability across OTAs automatically (works with your current website or without one).
+2. **PMS ligero integrado / Integrated Light PMS** *(included with Channel Manager; not sold standalone)*: Operations tab inside the same dashboard with visual occupancy planning, booking & guest profiles, daily housekeeping board (Pending / Cleaning / Ready), and check-in message templates for WhatsApp and email. No second software bill, no manual copying, reception and housekeeping synced in real time.
+3. **Motor de reservas directas / Commission-free Booking Engine**: 0% commission per booking.
+4. **Web profesional + motor de reservas / Professional Hospitality Website + Booking Engine** *(standalone / contratable sola)*: mobile-first, SEO-ready website. If the property already uses an external channel manager, Sincro Lab can embed that provider's booking engine into the new website.
+5. **SEO local / Local SEO (€400/month)** *(exclusive to Sincro Lab website clients / exclusivo para clientes que contratan la web con Sincro Lab)*: Google Business Profile optimization and local destination search rankings. Not sold standalone for external websites because Sincro Lab needs control over technical architecture, speed, and on-page SEO to guarantee results.
 
 ## Transparent Public Pricing (All + VAT, No Lock-In / Sin permanencia)
 - **Channel Manager Setup (one-time)**: from €190
@@ -21,7 +22,8 @@ Sincro Lab combina cuatro servicios modulares (contratables por separado o en Pa
   - 51–100 units: €529/month
   - 100+ units: Tailored plan with assisted migration
 - **Professional Website + Direct Booking Engine**: from €490 (one-time setup), 0% commission per direct booking
-- **Local SEO (Google Business Profile & local positioning)**: €400/month
+- **Integrated Light PMS (Operations tab: planning, guest profiles, daily housekeeping, WhatsApp/email check-in templates)**: integrated inside Sincro Lab with the Channel Manager (not sold standalone)
+- **Local SEO (Google Business Profile & local positioning)**: €400/month *(exclusive to clients who build their website with Sincro Lab)*
 - **Full Pack (Website + Booking Engine + Channel Manager + Local SEO)**: from €590 setup (saves €90) + from €390/month (saves €49/month)
 - **Unit counting rule**: In hotels and boutique hotels, 1 unit = 1 room type (not every physical room). In campsites and glamping sites, 1 unit = 1 pitch/bungalow/cabin/dome category. In vacation rentals, 1 unit = 1 apartment.
 

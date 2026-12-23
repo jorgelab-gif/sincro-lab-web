@@ -26,6 +26,7 @@
   .fn-bento>.t3{grid-column:1/7}.fn-bento>.t4{grid-column:7/13;margin-top:2rem}
   .fn-bento>.t5{grid-column:2/7}.fn-bento>.t6{grid-column:7/10;margin-top:2.5rem}.fn-bento>.t7{grid-column:10/13}
   .fn-bento>.t8{grid-column:1/8}
+  .fn-bento>.t9{grid-column:1/13;margin-top:1rem}
 }
 .fn-tile.t3{background:var(--tomate);color:var(--ink)}
 .fn-tile.t4{background:var(--cobalto);color:var(--paper)}
@@ -33,5 +34,6 @@
 .fn-tile.t6{background:var(--paper);color:var(--ink);--r:1.2deg}
 .fn-tile.t7{background:var(--cielo);color:var(--ink);--r:-.8deg}
 .fn-tile.t8{background:var(--rosa);color:var(--ink);--r:.6deg}
+.fn-tile.t9{background:var(--lima);color:var(--ink);--r:-.3deg}
 
 @media (max-width:47.99rem){.fn-tile .stamp{display:none}}
