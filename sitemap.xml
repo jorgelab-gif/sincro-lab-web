@@ -556,4 +556,36 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/blog/why-choose-sincro-lab/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/blog/por-que-elegir-sincro-lab/"/>
   </url>
+  <url>
+    <loc>https://sincro-lab.com/demo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/demo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/demo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/demo/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/en/demo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/demo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/demo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/demo/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/fr/demo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/demo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/demo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/demo/"/>
+  </url>
+  <url>
+    <loc>https://sincro-lab.com/pt/demo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sincro-lab.com/demo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/demo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/demo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/demo/"/>
+  </url>
 </urlset>

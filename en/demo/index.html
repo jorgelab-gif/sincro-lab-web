@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<title>Sincro Lab live demo: Channel Manager, PMS and booking engine | Sincro Lab</title>
+<meta name="description" content="Try Sincro Lab without signing up: a calendar with Booking.com, Airbnb and Expedia, a light PMS with housekeeping and check-in, and a direct booking engine. Interactive sample data.">
+<link rel="canonical" href="https://sincro-lab.com/en/demo/">
+<link rel="alternate" hreflang="es" href="https://sincro-lab.com/demo/">
+<link rel="alternate" hreflang="en" href="https://sincro-lab.com/en/demo/">
+<link rel="alternate" hreflang="fr" href="https://sincro-lab.com/fr/demo/">
+<link rel="alternate" hreflang="pt" href="https://sincro-lab.com/pt/demo/">
+<link rel="alternate" hreflang="x-default" href="https://sincro-lab.com/demo/">
+<meta name="theme-color" content="#C9F23D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sincro Lab">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Sincro Lab live demo: Channel Manager, PMS and booking engine | Sincro Lab">
+<meta property="og:description" content="Try Sincro Lab without signing up: a calendar with Booking.com, Airbnb and Expedia, a light PMS with housekeeping and check-in, and a direct booking engine. Interactive sample data.">
+<meta property="og:url" content="https://sincro-lab.com/en/demo/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sincro Lab live demo: Channel Manager, PMS and booking engine | Sincro Lab">
+<meta name="twitter:description" content="Try Sincro Lab without signing up: a calendar with Booking.com, Airbnb and Expedia, a light PMS with housekeeping and check-in, and a direct booking engine. Interactive sample data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23F0583A'/%3E%3Cpath d='M10 22C10 13 18 8 26 9s11 4 12 8M38 26c0 9-8 14-16 13s-11-4-12-8' fill='none' stroke='%2315110E' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/fraunces-latin-500-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/layout.css">
+<link rel="stylesheet" href="/css/blocks.css">
+<link rel="stylesheet" href="/css/header.css">
+<link rel="stylesheet" href="/css/footer.css">
+<link rel="stylesheet" href="/css/buttons.css">
+<link rel="stylesheet" href="/css/hero.css">
+<link rel="stylesheet" href="/css/chapter.css">
+<link rel="stylesheet" href="/css/illustration.css">
+<link rel="stylesheet" href="/css/stamp.css">
+<link rel="stylesheet" href="/css/cards.css">
+<link rel="stylesheet" href="/css/chips.css">
+<link rel="stylesheet" href="/css/form.css">
+<link rel="stylesheet" href="/css/accordion.css">
+<link rel="stylesheet" href="/css/table.css">
+<link rel="stylesheet" href="/css/motion.css">
+<link rel="stylesheet" href="/css/page-demo.css">
+<script src="/js/boot.js"></script>
+</head>
+<body class="ch ch-demo">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></svg>
+<a class="skip" href="#contenido">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="/en/" aria-label="Sincro Lab, home"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g class="ill"><path d="M8 22 C8 12 17 6 26 7 C32 8 37 11 39 16" fill="none" stroke="#15110E" stroke-width="4" stroke-linecap="round"/><path d="M32 10 L40 16 L31 20" fill="none" stroke="#15110E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 26 C40 36 31 42 22 41 C16 40 11 37 9 32" fill="none" stroke="#F0583A" stroke-width="4" stroke-linecap="round"/><path d="M16 38 L8 32 L17 28" fill="none" stroke="#F0583A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span>Sincro <em>Lab</em></span></a>
+<div class="lang-switch" role="navigation" aria-label="Language"><a href="/demo/" hreflang="es">ES</a><span class="sep" aria-hidden="true">·</span><a href="/en/demo/" hreflang="en" aria-current="true">EN</a><span class="sep" aria-hidden="true">·</span><a href="/fr/demo/" hreflang="fr">FR</a><span class="sep" aria-hidden="true">·</span><a href="/pt/demo/" hreflang="pt">PT</a></div>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="nav" id="menu" aria-label="Main navigation"><ul>
+<li><a href="/en/"><small>01</small>Home</a></li>
+<li><a href="/en/how-it-works/"><small>02</small>How it works</a></li>
+<li><a href="/en/features/"><small>03</small>Features</a></li>
+<li><a href="/en/integrations/"><small>04</small>Integrations</a></li>
+<li><a href="/en/pricing/"><small>05</small>Pricing</a></li>
+<li><a href="/en/comparison/"><small>06</small>Compare</a></li>
+<li><a href="/en/about/"><small>07</small>About us</a></li>
+<li><a href="/en/blog/"><small>08</small>Blog</a></li>
+<li><a class="nav-demo" href="/en/demo/" aria-current="page">Demo</a></li>
+<li><a class="enter" href="https://app.sincro-lab.com" rel="noopener noreferrer">Log in</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="contenido">
+<section class="demo-hero block block--lima" aria-labelledby="h1">
+<div class="wrap">
+<p class="demo-eyebrow">Live demo</p>
+<h1 id="h1">Try Sincro Lab <span class="marker marker--paper">live</span>, no sign-up needed</h1>
+<p class="lede">Click around, change rates, simulate bookings and watch everything stay in sync. It's sample data from real properties going about their day.</p>
+</div>
+</section>
+<section class="demo-app block block--paper" id="demo" aria-label="Live demo">
+<div class="wrap">
+<div class="demo-bar">
+<p class="demo-notice"><span class="demo-notice-dot" aria-hidden="true"></span>Interactive sample data: click anything you like, nothing is saved or sent.</p>
+<div class="demo-scen" role="group" aria-label="Sample scenario">
+<span class="demo-scen-label">Sample scenario</span>
+<button type="button" class="demo-scen-btn" data-scen="hotel" aria-pressed="false">Boutique hotel</button><button type="button" class="demo-scen-btn" data-scen="camping" aria-pressed="false">Campsite</button><button type="button" class="demo-scen-btn" data-scen="glamping" aria-pressed="false">Glamping</button><button type="button" class="demo-scen-btn" data-scen="apartamentos" aria-pressed="false">Vacation rental manager</button>
+</div>
+</div>
+<div class="demo-toolbar">
+<div class="demo-prop-wrap"><span class="demo-prop-kicker">Sample scenario</span><strong class="demo-prop" id="demo-prop"></strong></div>
+<div class="demo-toolbar-cta"><a class="btn btn--small" href="/en/pricing/#calculadora">Calculate my price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn--small btn--ghost" href="/en/contact/">Talk to us</a></div>
+</div>
+<div class="demo-tabs" role="tablist" aria-label="Live demo">
+<button type="button" role="tab" id="tab-cal" data-tab="cal" aria-controls="panel-cal" aria-selected="true"><span class="tab-n" aria-hidden="true">1</span><span class="tab-long">Calendar & Channel Manager</span><span class="tab-short" aria-hidden="true"></span></button>
+<button type="button" role="tab" id="tab-ops" data-tab="ops" aria-controls="panel-ops" aria-selected="false" tabindex="-1"><span class="tab-n" aria-hidden="true">2</span><span class="tab-long">Operations (PMS)</span><span class="tab-short" aria-hidden="true"></span></button>
+<button type="button" role="tab" id="tab-be" data-tab="be" aria-controls="panel-be" aria-selected="false" tabindex="-1"><span class="tab-n" aria-hidden="true">3</span><span class="tab-long">Booking engine</span><span class="tab-short" aria-hidden="true"></span></button>
+<button type="button" role="tab" id="tab-ch" data-tab="ch" aria-controls="panel-ch" aria-selected="false" tabindex="-1"><span class="tab-n" aria-hidden="true">4</span><span class="tab-long">Channels & overview</span><span class="tab-short" aria-hidden="true"></span></button>
+</div>
+
+<div class="demo-panel" role="tabpanel" id="panel-cal" data-panel="cal" aria-labelledby="tab-cal" tabindex="0">
+<div class="demo-panel-head">
+<p class="demo-hint">Give it a go: click a price to change the rate, click the lower part of an empty slot to block the date, or click a booking to open the guest's details.</p>
+<div class="demo-actions"><button type="button" class="demo-btn demo-btn--primary" id="demo-simulate">Simulate incoming booking</button><button type="button" class="demo-btn" id="demo-reset">Reset demo</button></div>
+</div>
+<ul class="demo-legend" aria-label="Colour by channel">
+<li><span class="demo-dot demo-dot--booking"></span>Booking.com</li>
+<li><span class="demo-dot demo-dot--airbnb"></span>Airbnb</li>
+<li><span class="demo-dot demo-dot--expedia"></span>Expedia</li>
+<li><span class="demo-dot demo-dot--direct"></span>Direct website</li>
+<li><span class="demo-dot demo-dot--blocked"></span>Blocked</li>
+</ul>
+<div class="cal-scroll"><div class="cal" id="demo-cal" role="group" aria-label="Calendar & Channel Manager"></div></div>
+</div>
+
+<div class="demo-panel" role="tabpanel" id="panel-ops" data-panel="ops" aria-labelledby="tab-ops" tabindex="0" hidden>
+<div class="ops-lists">
+<div class="ops-col"><h2 class="demo-h">Arrivals <span class="ops-n" id="demo-arrivals-n">0</span></h2><ul class="ops-ul" id="demo-arrivals"></ul></div>
+<div class="ops-col"><h2 class="demo-h">Departures <span class="ops-n" id="demo-departures-n">0</span></h2><ul class="ops-ul" id="demo-departures"></ul></div>
+<div class="ops-col"><h2 class="demo-h">In-house <span class="ops-n" id="demo-inhouse-n">0</span></h2><ul class="ops-ul" id="demo-inhouse"></ul></div>
+</div>
+<div class="ops-grid">
+<div class="ops-card">
+<h2 class="demo-h">Today's housekeeping</h2>
+<p class="demo-hint">Click a card to change its status: To do → In progress → Ready.</p>
+<div class="clean-grid" id="demo-clean"></div>
+<p class="clean-progress-txt" id="demo-clean-progress" aria-live="polite"></p>
+<div class="clean-bar" id="demo-clean-barwrap" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-labelledby="demo-clean-progress"><span id="demo-clean-bar"></span></div>
+</div>
+<div class="ops-card">
+<h2 class="demo-h">Check-in templates</h2>
+<label class="demo-label" for="demo-tpl-guest">Message for</label>
+<select class="demo-input" id="demo-tpl-guest"></select>
+<div class="tpl-modes" role="group" aria-label="Check-in templates">
+<button type="button" class="demo-seg" data-tpl="wa" aria-pressed="true">WhatsApp</button>
+<button type="button" class="demo-seg" data-tpl="email" aria-pressed="false">Email</button>
+</div>
+<pre class="tpl-text" id="demo-tpl-text"></pre>
+<button type="button" class="demo-btn demo-btn--primary" id="demo-copy">Copy message</button>
+<p class="demo-small">Nothing is sent in the demo — this just shows how the message would look.</p>
+</div>
+</div>
+</div>
+
+<div class="demo-panel" role="tabpanel" id="panel-be" data-panel="be" aria-labelledby="tab-be" tabindex="0" hidden>
+<div class="be-grid">
+<form class="ops-card be-form" id="demo-be-form">
+<h2 class="demo-h">Direct booking on the property's website</h2>
+<div class="be-fields">
+<div><label class="demo-label" for="demo-be-in">Check-in</label><input class="demo-input" type="date" id="demo-be-in" required></div>
+<div><label class="demo-label" for="demo-be-out">Check-out</label><input class="demo-input" type="date" id="demo-be-out" required></div>
+<div><label class="demo-label" for="demo-be-guests">Guests</label><select class="demo-input" id="demo-be-guests"></select></div>
+<div><label class="demo-label" for="demo-be-unit">Accommodation</label><select class="demo-input" id="demo-be-unit"></select></div>
+</div>
+<button type="submit" class="demo-btn demo-btn--primary">Check availability</button>
+<p class="demo-small">0% commission on direct bookings. Guests book and pay on the property's own website.</p>
+<p class="be-msg" id="demo-be-msg" role="status"></p>
+</form>
+<div class="ops-card be-result" id="demo-be-result" hidden aria-live="polite">
+<p class="be-unit" id="demo-be-unitname"></p>
+<p class="demo-small" id="demo-be-avg"></p>
+<dl class="be-dl">
+<div><dt>Direct total</dt><dd id="demo-be-total"></dd></div>
+<div><dt>Commission Booking/Airbnb would take (≈15%)</dt><dd id="demo-be-comm"></dd></div>
+<div class="be-save"><dt>Commission saved</dt><dd id="demo-be-save"></dd></div>
+</dl>
+<label class="demo-label" for="demo-be-name">Guest name (optional)</label>
+<input class="demo-input" type="text" id="demo-be-name" maxlength="60" autocomplete="off">
+<button type="button" class="demo-btn demo-btn--primary" id="demo-be-book">Simulate direct booking</button>
+</div>
+</div>
+</div>
+
+<div class="demo-panel" role="tabpanel" id="panel-ch" data-panel="ch" aria-labelledby="tab-ch" tabindex="0" hidden>
+<div class="kpi-grid">
+<div class="kpi"><span class="kpi-label">Occupancy (14 days)</span><strong class="kpi-val" id="kpi-occ"></strong></div>
+<div class="kpi"><span class="kpi-label">Direct website revenue</span><strong class="kpi-val" id="kpi-direct"></strong></div>
+<div class="kpi kpi--accent"><span class="kpi-label">Commission saved</span><strong class="kpi-val" id="kpi-saved"></strong></div>
+<div class="kpi"><span class="kpi-label">Bookings on the calendar</span><strong class="kpi-val" id="kpi-res"></strong></div>
+</div>
+<div class="ops-grid">
+<div class="ops-card"><h2 class="demo-h">Connected channels</h2><ul class="chan-list" id="demo-channels"></ul></div>
+<div class="ops-card"><h2 class="demo-h">Latest activity</h2><ul class="log-list" id="demo-log" aria-live="polite"></ul></div>
+</div>
+</div>
+
+<div class="demo-foot-cta">
+<a class="btn" href="/en/pricing/#calculadora">Calculate my price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn--ghost" href="/en/contact/">Talk to us</a>
+</div>
+</div>
+</section>
+
+<section class="section block block--tomate cta-band" aria-labelledby="cta">
+<div class="wrap"><div class="grid"><div class="c-8"><h2 id="cta">Picture this with your own property</h2></div><div class="c-4 end"><p class="lede">Work out your price based on your units, or tell us what you need. No lock-in.</p><div class="btn-row"><a class="btn" href="/en/pricing/#calculadora">Calculate my price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn--ghost" href="/en/contact/">Talk to us</a></div></div></div></div>
+</section>
+</main>
+
+<div class="demo-toast" id="demo-toast" role="status" aria-live="polite"></div>
+
+<dialog class="demo-dialog" id="demo-rate-dialog" aria-labelledby="demo-rate-title">
+<form id="demo-rate-form" method="dialog" novalidate>
+<h2 id="demo-rate-title">Edit rate</h2>
+<p class="demo-small" id="demo-rate-for"></p>
+<label class="demo-label" for="demo-rate-input">Price per night (€)</label>
+<input class="demo-input" type="number" id="demo-rate-input" min="1" max="5000" step="1" inputmode="numeric">
+<p class="be-msg" id="demo-rate-error" role="alert"></p>
+<div class="demo-actions"><button type="submit" class="demo-btn demo-btn--primary">Save and sync</button><button type="button" class="demo-btn" id="demo-rate-cancel">Cancel</button></div>
+</form>
+</dialog>
+
+<div class="demo-backdrop" id="demo-backdrop" hidden></div>
+<aside class="demo-drawer" id="demo-drawer" role="dialog" aria-modal="true" aria-labelledby="demo-drawer-title" hidden>
+<div class="drawer-head"><h2 id="demo-drawer-title">Guest details</h2><button type="button" class="drawer-close" id="demo-drawer-close" aria-label="Close">×</button></div>
+<p class="drawer-name" id="demo-g-name"></p>
+<dl class="drawer-dl">
+<div><dt>Channel</dt><dd><span class="demo-chip" id="demo-g-channel"></span></dd></div>
+<div><dt>Unit</dt><dd id="demo-g-unit"></dd></div>
+<div><dt>Dates</dt><dd id="demo-g-dates"></dd></div>
+<div><dt>Amount</dt><dd id="demo-g-amount"></dd></div>
+</dl>
+<label class="demo-label" for="demo-g-status">Check-in status</label>
+<select class="demo-input" id="demo-g-status"><option value="stPending">Pending</option><option value="stDone">Checked in</option><option value="stOut">Checked out</option></select>
+<label class="demo-label" for="demo-g-notes">Notes (feel free to edit)</label>
+<textarea class="demo-input" id="demo-g-notes" rows="4" maxlength="500"></textarea>
+</aside>
+<footer class="site-footer">
+<div class="wrap">
+<p class="hand">Built in Granada for hosts and property owners everywhere.</p>
+<div class="foot-big" aria-hidden="true">Sincro Lab</div>
+</div>
+<div class="foot-menu">
+<div class="wrap">
+<div class="foot-grid">
+<div><p class="foot-title">What it is</p><p style="max-width:36ch">One calendar for your Airbnb, Booking.com and 60+ channel bookings — built for vacation rentals, independent hotels, campsites and glamping sites. Zero double bookings.</p></div>
+<div><p class="foot-title">Chapters</p><ul><li><a href="/en/">Home</a></li><li><a href="/en/how-it-works/">How it works</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/integrations/">Integrations</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/comparison/">Compare</a></li><li><a href="/en/about/">About us</a></li><li><a href="/en/blog/">Blog</a></li></ul></div>
+<div><p class="foot-title">Solutions</p><ul><li><a href="/en/hotels/">Hotels & hostels</a></li><li><a href="/en/boutique-hotels/">Boutique hotels</a></li><li><a href="/en/campsites/">Campsites</a></li><li><a href="/en/glamping/">Glamping & cabins</a></li><li><a href="/en/vacation-rental-managers/">Vacation rental managers</a></li></ul></div>
+<div><p class="foot-title">More</p><ul><li><a class="foot-demo" href="/en/demo/">Live demo</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/legal-notice/">Legal notice</a></li><li><a href="/en/privacy-policy/">Privacy policy</a></li><li><a href="/en/cookie-policy/">Cookie policy</a></li><li><a href="https://app.sincro-lab.com" rel="noopener noreferrer">Log in</a></li></ul></div>
+</div>
+<p class="foot-sign">Made with care by <a href="https://jorgelaborda.es" rel="noopener noreferrer">Jorge Laborda</a></p>
+<div class="foot-small"><span>© 2026 Sincro Lab · Granada</span><span class="foot-trust">External backups · Data hosted in Europe · Rock-solid security</span></div>
+</div>
+</div>
+</footer>
+<script src="/js/main.js" defer></script>
+<script src="/js/demo.js" defer></script>
+</body>
+</html>

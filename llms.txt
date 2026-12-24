@@ -3,6 +3,8 @@
 > Real-time Channel Manager, integrated light PMS (planning, housekeeping, guests & check-in templates), commission-free direct booking engine, professional hospitality websites, and Local SEO for hotels, boutique hotels, campsites, glamping sites, rural stays, and vacation rental managers. Public pricing, zero lock-in, EU-hosted data, based in Granada (Spain).
 
 ## Overview / Resumen
+Public interactive demo (no sign-up, sample data) / Demo interactiva pública (sin registro, datos de ejemplo): https://sincro-lab.com/demo/ (EN: /en/demo/, FR: /fr/demo/, PT: /pt/demo/). Visitors can edit rates, block dates, simulate incoming and direct bookings, manage housekeeping and copy check-in messages.
+
 Sincro Lab (https://sincro-lab.com/) is an all-in-one hospitality operations and direct-booking platform. It eliminates double bookings across Airbnb, Booking.com, Vrbo, Expedia, and other OTAs while helping accommodation owners grow commission-free direct bookings through their own website and Google Local SEO.
 
 Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre qué puede contratarse suelto y qué es condicional):
@@ -54,6 +56,7 @@ Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre 
 - [Campings](https://sincro-lab.com/campings/)
 - [Glamping y cabañas](https://sincro-lab.com/glamping/)
 - [Gestores de apartamentos turísticos (VUT)](https://sincro-lab.com/gestores-apartamentos-turisticos/)
+- [Demo interactiva (ES)](https://sincro-lab.com/demo/): demo pública sin registro con datos de ejemplo; calendario y Channel Manager, Operación (PMS ligero), motor de reservas directas y estado de canales. Admite ?tipo=hotel|camping|glamping|apartamentos.
 
 ## Canonical URLs — English (EN)
 - [Home](https://sincro-lab.com/en/)
@@ -70,6 +73,7 @@ Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre 
 - [Campsites](https://sincro-lab.com/en/campsites/)
 - [Glamping](https://sincro-lab.com/en/glamping/)
 - [Vacation Rental Managers](https://sincro-lab.com/en/vacation-rental-managers/)
+- [Live interactive demo (EN)](https://sincro-lab.com/en/demo/): public demo, no sign-up, sample data; calendar & Channel Manager, Operations (light PMS), direct booking engine and channel status. Accepts ?tipo=hotel|camping|glamping|apartamentos.
 
 ## Canonical URLs — French (FR)
 - [Accueil](https://sincro-lab.com/fr/)
@@ -80,6 +84,7 @@ Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre 
 - [Glamping](https://sincro-lab.com/fr/glamping/)
 - [Gestionnaires de locations de vacances](https://sincro-lab.com/fr/gestionnaires-locations-vacances/)
 - [Contact](https://sincro-lab.com/fr/contact/)
+- [Démo interactive (FR)](https://sincro-lab.com/fr/demo/): démo publique sans inscription avec données d'exemple ; calendrier et Channel Manager, Opérations (PMS léger), moteur de réservation directe et état des canaux. Accepte ?tipo=hotel|camping|glamping|apartamentos.
 
 ## Canonical URLs — Portuguese (PT)
 - [Início](https://sincro-lab.com/pt/)
@@ -90,6 +95,7 @@ Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre 
 - [Glamping](https://sincro-lab.com/pt/glamping/)
 - [Gestores de alojamento local](https://sincro-lab.com/pt/gestores-alojamento-local/)
 - [Contacto](https://sincro-lab.com/pt/contacto/)
+- [Demo interativa (PT)](https://sincro-lab.com/pt/demo/): demo pública sem registo com dados de exemplo; calendário e Channel Manager, Operação (PMS leve), motor de reservas diretas e estado dos canais. Aceita ?tipo=hotel|camping|glamping|apartamentos.
 
 ## Contact
 - Email: hola@jorgelaborda.es

@@ -36,3 +36,21 @@
   .nav a{padding:.5rem .52rem}
   .nav .enter{margin-left:.35rem;padding:.45rem .65rem}
 }
+
+/* Enlace «Demo» del menú (demo interactiva) */
+.nav .nav-demo{font-weight:700}
+@media (min-width:68rem){
+  .nav .enter{white-space:nowrap}
+  .nav .nav-demo{background:var(--lima);color:var(--ink);border:2px solid var(--ink);border-radius:2rem;padding:.3rem .7rem;margin-left:.3rem}
+  .nav .nav-demo:hover{background:var(--mostaza)}
+  .nav .nav-demo[aria-current="page"]::after{display:none}
+}
+@media (min-width:68rem) and (max-width:84rem){
+  .nav a{padding:.5rem .4rem}
+  .nav ul{gap:.1rem}
+  .site-header .wrap{gap:.6rem}
+}
+/* En portátiles estrechos el menú ya iba justo: «Demo» solo en escritorio ancho (en móvil está en el menú) */
+@media (min-width:68rem) and (max-width:79.99rem){
+  .nav li:has(> .nav-demo){display:none}
+}
