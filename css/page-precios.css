@@ -33,3 +33,9 @@
 .pr-tag--p4{background:var(--rosa)}.pr-tag--p5{background:var(--cielo)}.pr-tag--p6{background:var(--tomate)}
 .pr-orient{margin-top:3rem;max-width:52ch;border-left:6px solid var(--lima);padding-left:1rem}
 
+/* Doble modalidad: cuota fija / cuota híbrida */
+.pr-modes{margin-top:3.5rem}
+.pr-modes-title{font-size:var(--t-l);margin-bottom:1.5rem}
+.pr-modes-table{margin-top:2.5rem}
+.pr-modes .fine{margin-top:1.25rem}
+#sl-reco:not(:empty){margin-top:.5rem;font-weight:700}

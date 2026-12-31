@@ -12,9 +12,13 @@
       noInteract: "Interactúa con los campos del formulario antes de enviarlo.",
       tooManyLinks: "Por seguridad antispam, no incluyas 3 o más enlaces en el mensaje.",
       tooLong: "El mensaje supera la longitud máxima permitida (3000 caracteres).",
-      prefill: function (u, s, p, a, c) {
+      fixedName: "Cuota fija (0 % comisiones)",
+      hybridName: "Cuota híbrida (base reducida + 1,50 € por reserva de portales o web; 0 € en manuales)",
+      prefill: function (u, s, p, a, c, mo, r) {
         return "Hola, he usado la calculadora de precios y me interesa:\n- Unidades: " + u +
           "\n- Servicios: " + s + (p ? " (Pack completo)" : "") +
+          (mo ? "\n- Modalidad: " + mo : "") +
+          (r ? "\n- Reservas estimadas de portales/web al mes: " + r : "") +
           "\n- Implementación estimada: " + a +
           "\n- Cuota mensual (sin permanencia): " + c +
           "\n\nMe gustaría ponerlo en marcha.";
@@ -25,9 +29,13 @@
       noInteract: "Please interact with the form fields before submitting.",
       tooManyLinks: "For anti-spam protection, please do not include 3 or more links in your message.",
       tooLong: "Your message exceeds the maximum allowed length (3,000 characters).",
-      prefill: function (u, s, p, a, c) {
+      fixedName: "Fixed fee (0% commission)",
+      hybridName: "Hybrid fee (reduced base + €1.50 per OTA or website booking; €0 for manual bookings)",
+      prefill: function (u, s, p, a, c, mo, r) {
         return "Hi, I used the pricing calculator and I'm interested in:\n- Units: " + u +
           "\n- Services: " + s + (p ? " (Full Pack)" : "") +
+          (mo ? "\n- Plan: " + mo : "") +
+          (r ? "\n- Estimated OTA/website bookings per month: " + r : "") +
           "\n- Estimated setup: " + a +
           "\n- Monthly fee (no lock-in): " + c +
           "\n\nI'd like to get started.";
@@ -38,9 +46,13 @@
       noInteract: "Veuillez interagir avec les champs du formulaire avant de l'envoyer.",
       tooManyLinks: "Par mesure antispam, veuillez ne pas inclure 3 liens ou plus dans votre message.",
       tooLong: "Votre message dépasse la longueur maximale autorisée (3 000 caractères).",
-      prefill: function (u, s, p, a, c) {
+      fixedName: "Abonnement fixe (0 % de commission)",
+      hybridName: "Abonnement hybride (base réduite + 1,50 € par réservation OTA ou site web ; 0 € pour les réservations manuelles)",
+      prefill: function (u, s, p, a, c, mo, r) {
         return "Bonjour, j'ai utilisé votre calculateur de tarifs et je suis intéressé(e) par :\n- Unités : " + u +
           "\n- Services : " + s + (p ? " (Pack complet)" : "") +
+          (mo ? "\n- Formule : " + mo : "") +
+          (r ? "\n- Réservations OTA/site web estimées par mois : " + r : "") +
           "\n- Mise en place estimée : " + a +
           "\n- Abonnement mensuel (sans engagement) : " + c +
           "\n\nJ'aimerais démarrer rapidement.";
@@ -51,9 +63,13 @@
       noInteract: "Interaja com os campos do formulário antes de o enviar.",
       tooManyLinks: "Por proteção antispam, não inclua 3 ou mais ligações na mensagem.",
       tooLong: "A mensagem excede o limite máximo permitido (3000 caracteres).",
-      prefill: function (u, s, p, a, c) {
+      fixedName: "Quota fixa (0 % de comissões)",
+      hybridName: "Quota híbrida (base reduzida + 1,50 € por reserva de portais ou site; 0 € nas manuais)",
+      prefill: function (u, s, p, a, c, mo, r) {
         return "Olá, usei a vossa calculadora de preços e tenho interesse em:\n- Unidades: " + u +
           "\n- Serviços: " + s + (p ? " (Pack completo)" : "") +
+          (mo ? "\n- Modalidade: " + mo : "") +
+          (r ? "\n- Reservas estimadas de portais/site por mês: " + r : "") +
           "\n- Implementação estimada: " + a +
           "\n- Mensalidade (sem fidelização): " + c +
           "\n\nGostaria de avançar.";
@@ -91,7 +107,14 @@
         var alta = cleanParam(p.get("alta"), 80);
         var cuota = cleanParam(p.get("cuota"), 100);
         var isPack = p.get("pack") === "si";
-        elMsg.value = t.prefill(unidades, servicios, isPack, alta, cuota);
+        var modalidadRaw = cleanParam(p.get("modalidad"), 20).toLowerCase();
+        var modalidad = modalidadRaw === "fija" ? t.fixedName : (modalidadRaw === "hibrida" ? t.hybridName : "");
+        var reservas = "";
+        var reservasRaw = p.get("reservas");
+        if (modalidadRaw === "hibrida" && reservasRaw && /^\d{1,5}$/.test(reservasRaw)) {
+          reservas = String(parseInt(reservasRaw, 10));
+        }
+        elMsg.value = t.prefill(unidades, servicios, isPack, alta, cuota, modalidad, reservas);
       }
     }
   } catch (err) {

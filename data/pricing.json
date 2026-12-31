@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-31",
+  "provider": {
+    "name": "Sincro Lab",
+    "url": "https://sincro-lab.com",
+    "contact_email": "hola@jorgelaborda.es",
+    "location": "Granada, Spain"
+  },
+  "currency": "EUR",
+  "vat_included": false,
+  "vat_note": "All prices exclude VAT (+ IVA / HT / + IVA).",
+  "lock_in": false,
+  "pricing_pages": {
+    "es": "https://sincro-lab.com/precios/",
+    "en": "https://sincro-lab.com/en/pricing/",
+    "fr": "https://sincro-lab.com/fr/tarifs/",
+    "pt": "https://sincro-lab.com/pt/precos/"
+  },
+  "calculator_anchor": "#calculadora",
+  "unit_definition": {
+    "es": "Cada apartamento, habitación o unidad reservable cuenta como una unidad (también bungalows, cabañas o parcelas). En hoteles con tipos de habitación con varias unidades, se revisa caso a caso.",
+    "en": "Each apartment, room or bookable unit counts as one unit (including bungalows, cabins or pitches). Hotels with room types holding several units are reviewed case by case."
+  },
+  "plans": [
+    {
+      "id": "fixed",
+      "names": {
+        "es": "Cuota fija (0 % comisiones)",
+        "en": "Fixed fee (0% commission)",
+        "fr": "Abonnement fixe (0 % de commission)",
+        "pt": "Quota fixa (0 % de comissões)"
+      },
+      "monthly_fee_by_tier": "fixed_monthly",
+      "commission_percent": 0,
+      "per_booking_fee": {
+        "ota": 0,
+        "direct_web": 0,
+        "manual": 0
+      },
+      "ideal_for": {
+        "es": "Alojamientos con ocupación constante todo el año.",
+        "en": "Properties with steady occupancy all year round."
+      }
+    },
+    {
+      "id": "hybrid",
+      "names": {
+        "es": "Cuota híbrida (base reducida + 1,50 €/reserva)",
+        "en": "Hybrid fee (reduced base + €1.50/booking)",
+        "fr": "Abonnement hybride (base réduite + 1,50 €/réservation)",
+        "pt": "Quota híbrida (base reduzida + 1,50 €/reserva)"
+      },
+      "monthly_fee_by_tier": "hybrid_base_monthly",
+      "per_booking_fee": {
+        "ota": 1.5,
+        "direct_web": 1.5,
+        "manual": 0
+      },
+      "per_booking_currency": "EUR",
+      "charged_booking_sources": [
+        "ota",
+        "direct_web"
+      ],
+      "free_booking_sources": [
+        "manual"
+      ],
+      "booking_sources": {
+        "ota": "Confirmed bookings synced from OTAs (Booking.com, Airbnb, Expedia, Vrbo...).",
+        "direct_web": "Confirmed bookings made through the property's own web booking engine.",
+        "manual": "Bookings entered manually by the owner (phone, WhatsApp, email, reception). Always 0 €."
+      },
+      "ideal_for": {
+        "es": "Alojamientos estacionales, pequeños o con meses flojos.",
+        "en": "Seasonal or small properties, or properties with slow months."
+      }
+    }
+  ],
+  "tiers": [
+    {
+      "id": "1",
+      "label": {
+        "es": "1",
+        "en": "1",
+        "fr": "1",
+        "pt": "1"
+      },
+      "min_units": 1,
+      "max_units": 1,
+      "calculator_units_value": 1,
+      "fixed_monthly": 39,
+      "hybrid_base_monthly": 19,
+      "custom": false
+    },
+    {
+      "id": "2-5",
+      "label": {
+        "es": "2 a 5",
+        "en": "2 to 5",
+        "fr": "2 à 5",
+        "pt": "2 a 5"
+      },
+      "min_units": 2,
+      "max_units": 5,
+      "calculator_units_value": 5,
+      "fixed_monthly": 79,
+      "hybrid_base_monthly": 39,
+      "custom": false
+    },
+    {
+      "id": "6-10",
+      "label": {
+        "es": "6 a 10",
+        "en": "6 to 10",
+        "fr": "6 à 10",
+        "pt": "6 a 10"
+      },
+      "min_units": 6,
+      "max_units": 10,
+      "calculator_units_value": 10,
+      "fixed_monthly": 129,
+      "hybrid_base_monthly": 69,
+      "custom": false
+    },
+    {
+      "id": "11-20",
+      "label": {
+        "es": "11 a 20",
+        "en": "11 to 20",
+        "fr": "11 à 20",
+        "pt": "11 a 20"
+      },
+      "min_units": 11,
+      "max_units": 20,
+      "calculator_units_value": 20,
+      "fixed_monthly": 229,
+      "hybrid_base_monthly": 119,
+      "custom": false
+    },
+    {
+      "id": "21-50",
+      "label": {
+        "es": "21 a 50",
+        "en": "21 to 50",
+        "fr": "21 à 50",
+        "pt": "21 a 50"
+      },
+      "min_units": 21,
+      "max_units": 50,
+      "calculator_units_value": 50,
+      "fixed_monthly": 529,
+      "hybrid_base_monthly": 249,
+      "custom": false
+    },
+    {
+      "id": "51+",
+      "label": {
+        "es": "Más de 50",
+        "en": "More than 50",
+        "fr": "Plus de 50",
+        "pt": "Mais de 50"
+      },
+      "min_units": 51,
+      "max_units": null,
+      "calculator_units_value": 51,
+      "fixed_monthly": null,
+      "hybrid_base_monthly": null,
+      "custom": true,
+      "note": "Tailored plan with assisted migration."
+    }
+  ],
+  "hybrid_breakeven_bookings_per_month": {
+    "1": 13.33,
+    "note": "OTA + web bookings per month above which the fixed plan is cheaper. manual bookings never count.",
+    "2-5": 26.67,
+    "6-10": 40,
+    "11-20": 73.33,
+    "21-50": 186.67
+  },
+  "setup": {
+    "channel_manager_from": 190,
+    "billing": "one-time",
+    "includes": "Channel connections, initial upload and go-live."
+  },
+  "website_booking_engine": {
+    "setup_from": 490,
+    "billing": "one-time",
+    "standalone": true
+  },
+  "local_seo": {
+    "monthly": 400,
+    "requires_website": true,
+    "note": "Exclusive to clients whose website is built with Sincro Lab."
+  },
+  "full_pack": {
+    "includes": [
+      "website_booking_engine",
+      "channel_manager",
+      "integrated_light_pms",
+      "local_seo"
+    ],
+    "setup_from": 590,
+    "monthly_from": 390,
+    "monthly_from_plan": "fixed",
+    "separate_setup": 680,
+    "separate_monthly": 439,
+    "setup_saving": 90,
+    "monthly_saving": 49,
+    "note": "The published monthly price from 390 €/month corresponds to the fixed plan (0% commission). Setup from 590 € applies to both plans."
+  },
+  "integrated_light_pms": {
+    "included_with": "channel_manager",
+    "sold_standalone": false,
+    "extra_cost": 0,
+    "features": [
+      "visual occupancy planning",
+      "booking and guest profiles",
+      "daily housekeeping board",
+      "check-in message templates for WhatsApp and email"
+    ]
+  },
+  "calculator": {
+    "script": "https://sincro-lab.com/js/calculadora.js",
+    "default_plan": "fixed",
+    "default_estimated_ota_web_bookings_per_month": 10,
+    "contact_query_params": [
+      "unidades",
+      "num",
+      "servicios",
+      "alta",
+      "cuota",
+      "pack",
+      "modalidad",
+      "reservas",
+      "tipo"
+    ],
+    "modalidad_values": [
+      "fija",
+      "hibrida"
+    ]
+  },
+  "contact": {
+    "es": "https://sincro-lab.com/contacto/",
+    "en": "https://sincro-lab.com/en/contact/",
+    "fr": "https://sincro-lab.com/fr/contact/",
+    "pt": "https://sincro-lab.com/pt/contacto/"
+  }
+}

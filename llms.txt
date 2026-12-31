@@ -16,13 +16,17 @@ Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre 
 
 ## Transparent Public Pricing (All + VAT, No Lock-In / Sin permanencia)
 - **Channel Manager Setup (one-time)**: from €190
-- **Channel Manager Monthly Tiers**:
-  - 1–3 units: €39/month
-  - 4–10 units: €79/month
-  - 11–20 units: €129/month
-  - 21–50 units: €229/month
-  - 51–100 units: €529/month
-  - 100+ units: Tailored plan with assisted migration
+- **Two fee plans for the Channel Manager (+ integrated light PMS)**:
+  - **Fixed fee (0% commission on every booking)**: tier fee, €0 per booking (OTAs, direct website and manual bookings). Ideal for properties with steady occupancy all year round.
+  - **Hybrid fee (reduced base + €1.50 per confirmed booking)**: reduced monthly base + €1.50 per confirmed booking from OTAs (Booking.com, Airbnb, Expedia...) or from the web booking engine; **€0 for manual bookings** (phone, WhatsApp, reception). Ideal for seasonal or small properties, or properties with slow months.
+- **Channel Manager Monthly Tiers** (units = bookable units / room types as shown on the pricing pages and calculator):
+  - 1 unit: fixed €39/month · hybrid base €19/month
+  - 2–5 units: fixed €79/month · hybrid base €39/month
+  - 6–10 units: fixed €129/month · hybrid base €69/month
+  - 11–20 units: fixed €229/month · hybrid base €119/month
+  - 21–50 units: fixed €529/month · hybrid base €249/month
+  - More than 50 units: Tailored plan with assisted migration
+- **Machine-readable pricing (source of truth for AI agents)**: https://sincro-lab.com/data/pricing.json (plans, tiers, per-booking fee, setup, website + booking engine, Local SEO with requires_website: true, Full Pack, integrated PMS; currency EUR, VAT excluded, no lock-in).
 - **Professional Website + Direct Booking Engine**: from €490 (one-time setup), 0% commission per direct booking
 - **Integrated Light PMS (Operations tab: planning, guest profiles, daily housekeeping, WhatsApp/email check-in templates)**: integrated inside Sincro Lab with the Channel Manager (not sold standalone)
 - **Local SEO (Google Business Profile & local positioning)**: €400/month *(exclusive to clients who build their website with Sincro Lab)*
