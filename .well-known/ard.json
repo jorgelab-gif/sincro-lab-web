@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "name": "Sincro Lab",
+  "description": "Hospitality Channel Manager, commission-free Direct Booking Engine, integrated Light PMS, websites, and Local SEO for hotels, campsites, glamping, and vacation rentals.",
+  "website": "https://sincro-lab.com/",
+  "languages": ["es", "en", "fr", "pt"],
+  "mcp": {
+    "endpoint": "https://sincro-lab-mcp.jorgelabordat.workers.dev/mcp",
+    "transport": "streamable-http",
+    "auth": "none",
+    "protocol_versions": ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"],
+    "health": "https://sincro-lab-mcp.jorgelabordat.workers.dev/health",
+    "tools": [
+      "list_plans_and_services",
+      "calculate_quote",
+      "prepare_onboarding_checkout"
+    ]
+  },
+  "links": {
+    "pricing_es": "https://sincro-lab.com/precios/",
+    "pricing_en": "https://sincro-lab.com/en/pricing/",
+    "pricing_fr": "https://sincro-lab.com/fr/tarifs/",
+    "pricing_pt": "https://sincro-lab.com/pt/precos/",
+    "demo_es": "https://sincro-lab.com/demo/",
+    "demo_en": "https://sincro-lab.com/en/demo/",
+    "contact_es": "https://sincro-lab.com/contacto/",
+    "contact_en": "https://sincro-lab.com/en/contact/"
+  }
+}

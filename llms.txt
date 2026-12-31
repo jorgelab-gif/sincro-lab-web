@@ -105,3 +105,8 @@ Sincro Lab combina cinco piezas en un mismo ecosistema (con reglas claras sobre 
 - Email: hola@jorgelaborda.es
 - Location: Granada, Spain
 - App: https://app.sincro-lab.com
+
+## Public MCP Server (for AI Agents)
+- Endpoint (Streamable HTTP, no auth): https://sincro-lab-mcp.jorgelabordat.workers.dev/mcp
+- Discovery: https://sincro-lab.com/.well-known/mcp.json and https://sincro-lab.com/.well-known/ard.json
+- Tools: list_plans_and_services, calculate_quote, prepare_onboarding_checkout

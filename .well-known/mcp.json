@@ -1,0 +1,50 @@
+{
+  "mcp_version": "2025-03-26",
+  "name": "sincro-lab-mcp",
+  "title": "Sincro Lab — Hospitality Pricing & Onboarding MCP",
+  "description": "Public read-only MCP server for Sincro Lab (sincro-lab.com): inspect hospitality plans (Fixed 0% commission vs Hybrid), compute exact EUR quotes with break-even analysis, and generate 1-click pre-filled onboarding checkout links.",
+  "version": "1.0.0",
+  "homepage": "https://sincro-lab.com/",
+  "endpoint": "https://sincro-lab-mcp.jorgelabordat.workers.dev/mcp",
+  "transport": "streamable-http",
+  "auth": {
+    "type": "none"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "list_plans_and_services",
+      "description": "List all Sincro Lab plans, unit tiers, Fixed vs Hybrid pricing, modular services, rules, and interactive demo URLs in es/en/fr/pt.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "calculate_quote",
+      "description": "Calculate an exact EUR (+ VAT) quote comparing Fixed (0% commissions) vs Hybrid with break-even bookings/month and pre-filled contact/calculator URLs.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "prepare_onboarding_checkout",
+      "description": "Generate a 1-click pre-filled Sincro Lab onboarding/purchase URL and tailored interactive demo URL for the property owner.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}
